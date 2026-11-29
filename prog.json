@@ -5841,6 +5841,269 @@
 }
 ],
 "dlg": []
+},
+{
+"id": "banque",
+"lv": "A2",
+"title": "Banque, poste et démarches",
+"icon": "🏦",
+"items": [
+{
+"id": "B:통장",
+"ko": "통장",
+"fr": "livret bancaire, compte",
+"t": "w"
+},
+{
+"id": "B:계좌",
+"ko": "계좌",
+"fr": "compte bancaire",
+"t": "w"
+},
+{
+"id": "B:계좌 번호",
+"ko": "계좌 번호",
+"fr": "numéro de compte",
+"t": "w"
+},
+{
+"id": "B:카드",
+"ko": "카드",
+"fr": "carte (bancaire)",
+"t": "w"
+},
+{
+"id": "B:현금",
+"ko": "현금",
+"fr": "espèces, liquide",
+"t": "w"
+},
+{
+"id": "B:동전",
+"ko": "동전",
+"fr": "pièce de monnaie",
+"t": "w"
+},
+{
+"id": "B:지폐",
+"ko": "지폐",
+"fr": "billet de banque",
+"t": "w"
+},
+{
+"id": "B:수수료",
+"ko": "수수료",
+"fr": "frais, commission",
+"t": "w"
+},
+{
+"id": "B:환율",
+"ko": "환율",
+"fr": "taux de change",
+"t": "w"
+},
+{
+"id": "B:송금",
+"ko": "송금",
+"fr": "virement, envoi d'argent",
+"t": "w"
+},
+{
+"id": "B:입금",
+"ko": "입금",
+"fr": "dépôt (d'argent)",
+"t": "w"
+},
+{
+"id": "B:출금",
+"ko": "출금",
+"fr": "retrait (d'argent)",
+"t": "w"
+},
+{
+"id": "B:현금인출기",
+"ko": "현금인출기",
+"fr": "distributeur de billets",
+"t": "w"
+},
+{
+"id": "B:비밀번호",
+"ko": "비밀번호",
+"fr": "mot de passe, code",
+"t": "w"
+},
+{
+"id": "B:신분증",
+"ko": "신분증",
+"fr": "pièce d'identité",
+"t": "w"
+},
+{
+"id": "B:서명",
+"ko": "서명",
+"fr": "signature",
+"t": "w"
+},
+{
+"id": "B:번호표",
+"ko": "번호표",
+"fr": "ticket d'attente numéroté",
+"t": "w"
+},
+{
+"id": "B:창구",
+"ko": "창구",
+"fr": "guichet",
+"t": "w"
+},
+{
+"id": "B:소포",
+"ko": "소포",
+"fr": "colis",
+"t": "w"
+},
+{
+"id": "B:편지",
+"ko": "편지",
+"fr": "lettre",
+"t": "w"
+},
+{
+"id": "B:우표",
+"ko": "우표",
+"fr": "timbre",
+"t": "w"
+},
+{
+"id": "B:주소",
+"ko": "주소",
+"fr": "adresse",
+"t": "w"
+},
+{
+"id": "B:우편번호",
+"ko": "우편번호",
+"fr": "code postal",
+"t": "w"
+},
+{
+"id": "B:택배",
+"ko": "택배",
+"fr": "livraison de colis",
+"t": "w"
+},
+{
+"id": "B:영수증#banque",
+"ko": "영수증",
+"fr": "reçu, ticket",
+"t": "w"
+},
+{
+"id": "B:보내다#banque",
+"ko": "보내다",
+"fr": "envoyer",
+"t": "w"
+},
+{
+"id": "B:찾다#banque",
+"ko": "찾다",
+"fr": "retirer (de l'argent), chercher",
+"t": "w"
+},
+{
+"id": "B:바꾸다#banque",
+"ko": "바꾸다",
+"fr": "changer, échanger",
+"t": "w"
+},
+{
+"id": "B:돈을 찾고 싶어요",
+"ko": "돈을 찾고 싶어요",
+"fr": "je voudrais retirer de l'argent",
+"t": "e"
+},
+{
+"id": "B:환전하고 싶어요",
+"ko": "환전하고 싶어요",
+"fr": "je voudrais changer de l'argent",
+"t": "e"
+},
+{
+"id": "B:번호표를 뽑으세요",
+"ko": "번호표를 뽑으세요",
+"fr": "prenez un ticket",
+"t": "e"
+},
+{
+"id": "B:여기에 서명해 주세요",
+"ko": "여기에 서명해 주세요",
+"fr": "signez ici, s'il vous plaît",
+"t": "e"
+},
+{
+"id": "B:수수료가 얼마예요?",
+"ko": "수수료가 얼마예요?",
+"fr": "combien sont les frais ?",
+"t": "e"
+},
+{
+"id": "B:비밀번호를 눌러 주세요",
+"ko": "비밀번호를 눌러 주세요",
+"fr": "tapez votre code",
+"t": "e"
+},
+{
+"id": "B:신분증 있으세요?",
+"ko": "신분증 있으세요?",
+"fr": "vous avez une pièce d'identité ?",
+"t": "e"
+},
+{
+"id": "B:빠른 우편으로 보내 주세요",
+"ko": "빠른 우편으로 보내 주세요",
+"fr": "envoyez-le en courrier express",
+"t": "e"
+},
+{
+"id": "B:유로를 원으로 바꾸고 싶어요.",
+"ko": "유로를 원으로 바꾸고 싶어요.",
+"fr": "Je voudrais changer des euros en wons.",
+"t": "p"
+},
+{
+"id": "B:오늘 환율이 어떻게 돼요?",
+"ko": "오늘 환율이 어떻게 돼요?",
+"fr": "Quel est le taux de change aujourd'hui ?",
+"t": "p"
+},
+{
+"id": "B:이 소포를 프랑스로 보내고 싶어요.",
+"ko": "이 소포를 프랑스로 보내고 싶어요.",
+"fr": "Je voudrais envoyer ce colis en France.",
+"t": "p"
+},
+{
+"id": "B:며칠 걸려요?",
+"ko": "며칠 걸려요?",
+"fr": "Combien de jours ça prend ?",
+"t": "p"
+},
+{
+"id": "B:현금인출기가 어디에 있어요?",
+"ko": "현금인출기가 어디에 있어요?",
+"fr": "Où est le distributeur de billets ?",
+"t": "p"
+},
+{
+"id": "B:카드가 안 돼요. 현금으로 낼게요.",
+"ko": "카드가 안 돼요. 현금으로 낼게요.",
+"fr": "La carte ne passe pas. Je vais payer en espèces.",
+"t": "p"
+}
+],
+"dlg": [
+"pA2k"
+]
 }
 ],
 "dialogues": [
@@ -6849,6 +7112,60 @@
 "D'y aller ensemble la prochaine fois",
 "D'aller au cinéma",
 "De dîner"
+],
+"a": 0
+}
+]
+},
+{
+"id": "pA2k",
+"lv": "A2",
+"title": "À la banque à Séoul",
+"ctx": "Arnaud change de l'argent avant une tournée en Corée.",
+"prog": 1,
+"lines": [
+{
+"s": "A",
+"ko": "어서 오세요. 무엇을 도와드릴까요?",
+"fr": "Bienvenue. Que puis-je faire pour vous ?"
+},
+{
+"s": "B",
+"ko": "유로를 원으로 바꾸고 싶어요. 오늘 환율이 어떻게 돼요?",
+"fr": "Je voudrais changer des euros en wons. Quel est le taux aujourd'hui ?"
+},
+{
+"s": "A",
+"ko": "1유로에 천오백 원이에요. 신분증 있으세요?",
+"fr": "1 500 wons pour un euro. Vous avez une pièce d'identité ?"
+},
+{
+"s": "B",
+"ko": "네, 여기 여권이요. 수수료도 있어요?",
+"fr": "Oui, voici mon passeport. Il y a aussi des frais ?"
+},
+{
+"s": "A",
+"ko": "네, 이천 원이에요. 여기에 서명해 주세요.",
+"fr": "Oui, 2 000 wons. Signez ici, s'il vous plaît."
+}
+],
+"qs": [
+{
+"q": "Que veut faire B ?",
+"opts": [
+"Changer des euros en wons",
+"Ouvrir un compte",
+"Envoyer un colis"
+],
+"a": 0
+},
+{
+"q": "Combien coûtent les frais ?",
+"opts": [
+"2 000 wons",
+"1 500 wons",
+"Il n'y en a pas"
 ],
 "a": 0
 }

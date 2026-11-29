@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-23",
- "lastCourse": 17,
+ "updated": "2026-11-29",
+ "lastCourse": 18,
  "canvasUrl": "https://preply.com/fr/canvas/10874778/8404649?canvas_source=learner_home_lesson_materials",
  "cours": [
   {
@@ -87,6 +87,11 @@
    "n": 17,
    "date": "21/11",
    "topic": "La première, sous-titres, ma devise"
+  },
+  {
+   "n": 18,
+   "date": "26/11",
+   "topic": "Rhume, accueillir un événement, remplacer un spectacle annulé, savoir dire non"
   }
  ],
  "sections": [
@@ -427,7 +432,7 @@
     {
      "ko": "부럽네요 / 부러워요",
      "fr": "Je suis jaloux(se)",
-     "c": "3·6",
+     "c": "3·6·18",
      "ic": "😒",
      "lv": "A2"
     },
@@ -542,6 +547,48 @@
      "c": "11",
      "ic": "🎉",
      "lv": "A2"
+    },
+    {
+     "ko": "다행이네요",
+     "fr": "Heureusement ! / Tant mieux",
+     "c": "18",
+     "ic": "😌",
+     "lv": "A2"
+    },
+    {
+     "ko": "잠깐만요 / 잠시만요",
+     "fr": "Un instant, s'il vous plaît",
+     "c": "18",
+     "ic": "✋",
+     "lv": "A1"
+    },
+    {
+     "ko": "그게 인생이에요",
+     "fr": "C'est la vie",
+     "c": "18",
+     "ic": "🤷",
+     "lv": "A2"
+    },
+    {
+     "ko": "심각하지 않아요",
+     "fr": "Ce n'est pas grave (pas sérieux)",
+     "c": "18",
+     "ic": "👌",
+     "lv": "A2"
+    },
+    {
+     "ko": "그렇게 심각하지 않아요",
+     "fr": "Ce n'est pas si grave",
+     "c": "18",
+     "ic": "👌",
+     "lv": "B1"
+    },
+    {
+     "ko": "감동했겠네요",
+     "fr": "Tu as dû être ému(e)",
+     "c": "18",
+     "ic": "🥹",
+     "lv": "B1"
     }
    ]
   },
@@ -686,7 +733,7 @@
     {
      "ko": "놀랐어요",
      "fr": "J'ai été surpris(e) (놀라다)",
-     "c": "5·11",
+     "c": "5·11·18",
      "ic": "😯",
      "lv": "A2"
     },
@@ -765,6 +812,34 @@
      "fr": "Se plaindre",
      "c": "10",
      "ic": "😤",
+     "lv": "A2"
+    },
+    {
+     "ko": "과찬이세요",
+     "fr": "Vous êtes trop aimable (trop de compliments)",
+     "c": "18",
+     "ic": "😊",
+     "lv": "B1"
+    },
+    {
+     "ko": "너무 친절해요",
+     "fr": "Je suis trop gentil",
+     "c": "18",
+     "ic": "😇",
+     "lv": "A2"
+    },
+    {
+     "ko": "감동했어요",
+     "fr": "J'ai été ému",
+     "c": "18",
+     "ic": "🥹",
+     "lv": "A2"
+    },
+    {
+     "ko": "정말 기쁘네요",
+     "fr": "Je suis vraiment content(e)",
+     "c": "18",
+     "ic": "😄",
      "lv": "A2"
     }
    ]
@@ -983,6 +1058,20 @@
      "c": "1",
      "ic": "⭐",
      "lv": "B1"
+    },
+    {
+     "ko": "프랑스티비",
+     "fr": "France Télévisions",
+     "c": "18",
+     "ic": "📺",
+     "lv": "A2"
+    },
+    {
+     "ko": "오페라를 위해(서)",
+     "fr": "Pour l'opéra",
+     "c": "18",
+     "ic": "🎭",
+     "lv": "B1"
     }
    ]
   },
@@ -1057,7 +1146,7 @@
     {
      "ko": "스크린 / 화면",
      "fr": "Écran",
-     "c": "13",
+     "c": "13·18",
      "ic": "🖥️",
      "lv": "B1"
     },
@@ -1183,7 +1272,7 @@
     {
      "ko": "취소되다",
      "fr": "Être annulé",
-     "c": "7",
+     "c": "7·18",
      "ic": "❌",
      "lv": "B1"
     },
@@ -1305,6 +1394,27 @@
      "c": "8",
      "ic": "💼",
      "lv": "B1"
+    },
+    {
+     "ko": "컨벤션 / 엑스포 / 포럼",
+     "fr": "Congrès / salon (exposition) / forum",
+     "c": "18",
+     "ic": "🏛️",
+     "lv": "A2"
+    },
+    {
+     "ko": "대체하다",
+     "fr": "Remplacer",
+     "c": "18",
+     "ic": "🔄",
+     "lv": "B1"
+    },
+    {
+     "ko": "취소하다",
+     "fr": "Annuler",
+     "c": "18",
+     "ic": "❌",
+     "lv": "A2"
     }
    ]
   },
@@ -1515,6 +1625,55 @@
      "c": "7",
      "ic": "🤞",
      "lv": "B2"
+    },
+    {
+     "ko": "맞이하다",
+     "fr": "Accueillir (des invités, un événement)",
+     "c": "18",
+     "ic": "🤝",
+     "lv": "B1"
+    },
+    {
+     "ko": "맞이할 수 있을지 볼 거예요",
+     "fr": "On va voir si on pourra les accueillir",
+     "c": "18",
+     "ic": "🤔",
+     "lv": "B2"
+    },
+    {
+     "ko": "보여줘야 해요",
+     "fr": "Je dois (le) montrer",
+     "c": "18",
+     "ic": "👀",
+     "lv": "A2"
+    },
+    {
+     "ko": "요청하다",
+     "fr": "Demander (officiellement), solliciter",
+     "c": "18",
+     "ic": "📨",
+     "lv": "B1"
+    },
+    {
+     "ko": "취소된 공연을 대체할 것을 준비해 달라고 요청했어요",
+     "fr": "On m'a demandé de préparer de quoi remplacer le spectacle annulé",
+     "c": "18",
+     "ic": "📺",
+     "lv": "B2"
+    },
+    {
+     "ko": "도와줘야 했어요",
+     "fr": "J'ai dû aider",
+     "c": "18",
+     "ic": "🤝",
+     "lv": "A2"
+    },
+    {
+     "ko": "더 할 수는 없어요",
+     "fr": "Je ne peux pas en faire plus",
+     "c": "18",
+     "ic": "✋",
+     "lv": "B1"
     }
    ]
   },
@@ -1683,6 +1842,62 @@
      "c": "9",
      "ic": "🥖",
      "lv": "A2"
+    },
+    {
+     "ko": "감기 걸렸어요",
+     "fr": "J'ai attrapé un rhume",
+     "c": "18",
+     "ic": "🤧",
+     "lv": "A1"
+    },
+    {
+     "ko": "태블릿으로 앱을 만들었어요",
+     "fr": "J'ai créé une appli sur la tablette",
+     "c": "18",
+     "ic": "📱",
+     "lv": "B1"
+    },
+    {
+     "ko": "앱으로 많이 연습했어요",
+     "fr": "Je me suis beaucoup entraîné avec l'appli",
+     "c": "18",
+     "ic": "📲",
+     "lv": "A2"
+    },
+    {
+     "ko": "쉴 거예요",
+     "fr": "Je vais me reposer",
+     "c": "18",
+     "ic": "🛋️",
+     "lv": "A2"
+    },
+    {
+     "ko": "전혀 쉴 수 없어요",
+     "fr": "Je ne peux pas du tout me reposer",
+     "c": "18",
+     "ic": "😩",
+     "lv": "B1"
+    },
+    {
+     "ko": "언제 쉴 수 있을지 몰라요",
+     "fr": "Je ne sais pas quand je pourrai me reposer",
+     "c": "18",
+     "ic": "🤷",
+     "lv": "B1"
+    },
+    {
+     "ko": "거절을 못해요",
+     "fr": "Je ne sais pas dire non",
+     "c": "18",
+     "ic": "🙅",
+     "lv": "B1"
+    },
+    {
+     "ko": "거절을 더 잘해야 해요",
+     "fr": "Je dois apprendre à mieux dire non",
+     "c": "18",
+     "ic": "💪",
+     "lv": "B1"
     }
    ]
   },
@@ -1736,7 +1951,7 @@
     {
      "ko": "다다음 주",
      "fr": "Dans deux semaines",
-     "c": "5",
+     "c": "5·18",
      "ic": "⏩",
      "lv": "A1"
     },
@@ -1942,6 +2157,20 @@
      "c": "11·13",
      "ic": "☕",
      "lv": "A1"
+    },
+    {
+     "ko": "사일 동안 쉴 거예요",
+     "fr": "Je vais me reposer pendant quatre jours",
+     "c": "18",
+     "ic": "🛌",
+     "lv": "A2"
+    },
+    {
+     "ko": "일요일에 쉴 수 있을지도 몰라요",
+     "fr": "Dimanche, je pourrai peut-être me reposer",
+     "c": "18",
+     "ic": "🗓️",
+     "lv": "B1"
     }
    ]
   },
@@ -2075,6 +2304,13 @@
      "c": "7",
      "ic": "🌪️",
      "lv": "A1"
+    },
+    {
+     "ko": "남프랑스랑 비교하면 날씨가 안 좋겠네요",
+     "fr": "Par rapport au sud de la France, le temps doit être moins bon",
+     "c": "18",
+     "ic": "🌥️",
+     "lv": "B1"
     }
    ]
   },
@@ -2313,6 +2549,55 @@
      "c": "9",
      "ic": "🕊️",
      "lv": "A2"
+    },
+    {
+     "ko": "지하철 탈 때 한국어 공부해요",
+     "fr": "Je révise le coréen quand je prends le métro",
+     "c": "18",
+     "ic": "🚇",
+     "lv": "A2"
+    },
+    {
+     "ko": "보여주다",
+     "fr": "Montrer",
+     "c": "18",
+     "ic": "👀",
+     "lv": "A2"
+    },
+    {
+     "ko": "필요해요",
+     "fr": "J'en ai besoin",
+     "c": "18",
+     "ic": "🙏",
+     "lv": "A1"
+    },
+    {
+     "ko": "선물",
+     "fr": "Cadeau",
+     "c": "18",
+     "ic": "🎁",
+     "lv": "A1"
+    },
+    {
+     "ko": "저한테 선물을 줬어요",
+     "fr": "Ils m'ont offert un cadeau",
+     "c": "18",
+     "ic": "🎁",
+     "lv": "A2"
+    },
+    {
+     "ko": "친구들이에요",
+     "fr": "Ce sont des amis (et non 친구들 있어요)",
+     "c": "18",
+     "ic": "👫",
+     "lv": "A1"
+    },
+    {
+     "ko": "산소",
+     "fr": "Oxygène",
+     "c": "18",
+     "ic": "🫧",
+     "lv": "B1"
     }
    ]
   },
@@ -2432,6 +2717,34 @@
      "c": "9",
      "ic": "🚶‍♂️",
      "lv": "A2"
+    },
+    {
+     "ko": "내일 아침에 몽쁠리에에 돌아갈 거예요",
+     "fr": "Demain matin, je rentre à Montpellier",
+     "c": "18",
+     "ic": "🚄",
+     "lv": "A2"
+    },
+    {
+     "ko": "돌아가고 싶어요",
+     "fr": "Je veux rentrer",
+     "c": "18",
+     "ic": "🏠",
+     "lv": "A2"
+    },
+    {
+     "ko": "남프랑스",
+     "fr": "Le sud de la France",
+     "c": "18",
+     "ic": "☀️",
+     "lv": "A2"
+    },
+    {
+     "ko": "지하철",
+     "fr": "Métro",
+     "c": "18",
+     "ic": "🚇",
+     "lv": "A1"
     }
    ]
   },
@@ -2775,6 +3088,13 @@
      "c": "14",
      "ic": "🧭",
      "lv": "A2"
+    },
+    {
+     "ko": "비교하다",
+     "fr": "Comparer",
+     "c": "18",
+     "ic": "⚖️",
+     "lv": "B1"
     }
    ]
   }
@@ -3054,6 +3374,15 @@
      "c": "4",
      "ic": "👍",
      "lv": "B1"
+    },
+    {
+     "form": "-아/어야 했어요",
+     "sens": "J'ai dû…",
+     "ex": "도와줘야 했어요",
+     "tr": "J'ai dû aider",
+     "c": "18",
+     "ic": "😓",
+     "lv": "A2"
     }
    ]
   },
@@ -3131,6 +3460,15 @@
      "c": "11",
      "ic": "↪️",
      "lv": "B2"
+    },
+    {
+     "form": "-(으)ㄹ지도 몰라요",
+     "sens": "Peut-être que… (possibilité)",
+     "ex": "일요일에 쉴 수 있을지도 몰라요",
+     "tr": "Dimanche, je pourrai peut-être me reposer",
+     "c": "18",
+     "ic": "🤞",
+     "lv": "B1"
     }
    ]
   },
@@ -3293,6 +3631,42 @@
      "tr": "La journée vient de commencer",
      "c": "2",
      "ic": "🚦",
+     "lv": "B1"
+    },
+    {
+     "form": "-아/어 달라고 하다 / 요청하다",
+     "sens": "Rapporter une demande (« on m'a demandé de… »)",
+     "ex": "준비해 달라고 요청했어요",
+     "tr": "On m'a demandé de préparer (pour eux)",
+     "c": "18",
+     "ic": "🗣️",
+     "lv": "B2"
+    },
+    {
+     "form": "-(으)ㄹ지 보다",
+     "sens": "Voir si…",
+     "ex": "맞이할 수 있을지 볼 거예요",
+     "tr": "On va voir si on pourra les accueillir",
+     "c": "18",
+     "ic": "🔍",
+     "lv": "B2"
+    },
+    {
+     "form": "-(으)ㄹ지 모르다",
+     "sens": "Ne pas savoir si / quand…",
+     "ex": "언제 쉴 수 있을지 몰라요",
+     "tr": "Je ne sais pas quand je pourrai me reposer",
+     "c": "18",
+     "ic": "❓",
+     "lv": "B1"
+    },
+    {
+     "form": "-된 (passif)",
+     "sens": "Qui a été… (forme passive en -되다)",
+     "ex": "취소된 공연",
+     "tr": "Le spectacle annulé",
+     "c": "18",
+     "ic": "🔁",
      "lv": "B1"
     }
    ]
@@ -3493,6 +3867,24 @@
      "c": "9",
      "ic": "📈",
      "lv": "B1"
+    },
+    {
+     "form": "-랑 비교하면",
+     "sens": "Par rapport à…, comparé à…",
+     "ex": "남프랑스랑 비교하면",
+     "tr": "Par rapport au sud de la France",
+     "c": "18",
+     "ic": "⚖️",
+     "lv": "B1"
+    },
+    {
+     "form": "N을/를 위해(서)",
+     "sens": "Pour (au profit de)",
+     "ex": "오페라를 위해서",
+     "tr": "Pour l'opéra",
+     "c": "18",
+     "ic": "🎯",
+     "lv": "B1"
     }
    ]
   }
@@ -3502,25 +3894,29 @@
    "form": "거 = 것",
    "sens": "chose (forme orale)",
    "ex": "필요한 거 있어요?",
-   "ic": "📦"
+   "ic": "📦",
+   "lv": "A2"
   },
   {
    "form": "건 = 것은",
    "sens": "thème",
    "ex": "걷는 건 어려워요",
-   "ic": "🏷️"
+   "ic": "🏷️",
+   "lv": "A2"
   },
   {
    "form": "게 = 것이",
    "sens": "sujet",
    "ex": "공부하는 게 좋아요",
-   "ic": "👤"
+   "ic": "👤",
+   "lv": "A2"
   },
   {
    "form": "걸 = 것을",
    "sens": "objet",
    "ex": "친구 있다는 걸 잊지 마세요",
-   "ic": "🎯"
+   "ic": "🎯",
+   "lv": "A2"
   }
  ],
  "prononciation": [
@@ -3528,49 +3924,64 @@
    "ko": "의",
    "fr": "Se prononce presque ㅣ ou ㅔ selon la position",
    "c": "5",
-   "ic": "👄"
+   "ic": "👄",
+   "lv": "A2"
   },
   {
    "ko": "ㅔ ≈ ㅐ · ㅚ ≈ ㅙ · ㅒ ≈ ㅖ",
    "fr": "Se prononcent pareil aujourd'hui",
    "c": "5",
-   "ic": "👂"
+   "ic": "👂",
+   "lv": "A2"
   },
   {
    "ko": "ㅂ + ㅁ → ㅁ",
    "fr": "업무 se dit [엄무]",
    "c": "6",
-   "ic": "🔗"
+   "ic": "🔗",
+   "lv": "A2"
   },
   {
    "ko": "국립",
    "fr": "Se dit [궁닙]",
    "c": "13",
-   "ic": "🏛️"
+   "ic": "🏛️",
+   "lv": "A2"
   },
   {
    "ko": "신뢰",
    "fr": "Se dit [실뢰]",
    "c": "13",
-   "ic": "🤞"
+   "ic": "🤞",
+   "lv": "A2"
   },
   {
    "ko": "폭력적",
    "fr": "Se dit [퐁녁쩍]",
    "c": "10",
-   "ic": "👊"
+   "ic": "👊",
+   "lv": "A2"
   },
   {
    "ko": "옮기다",
    "fr": "Se dit [옴기다]",
    "c": "8",
-   "ic": "📦"
+   "ic": "📦",
+   "lv": "A2"
   },
   {
    "ko": "위해",
    "fr": "Se dit à peu près [wi-é]",
    "c": "16",
-   "ic": "🎯"
+   "ic": "🎯",
+   "lv": "A2"
+  },
+  {
+   "ko": "ㄱ ㅋ ㄲ · ㄷ ㅌ ㄸ · ㅂ ㅍ ㅃ · ㅈ ㅊ ㅉ · ㅅ ㅆ",
+   "fr": "Aspirées (ㅋ ㅌ ㅍ ㅊ) : voix plus aiguë ; tendues (ㄲ ㄸ ㅃ ㅉ ㅆ) : gorge serrée, petit « grésillement » (vocal fry)",
+   "c": "18",
+   "ic": "👂",
+   "lv": "A1"
   }
  ]
 }
