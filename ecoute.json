@@ -2990,5 +2990,859 @@
     "fr": "Nous avons profité de cet épisode pour revoir entièrement nos méthodes de travail."
    }
   ]
- }
+ },
+ "roles": [
+  {
+   "id": "rA1a",
+   "lv": "A1",
+   "title": "Se présenter à l'équipe",
+   "ctx": "Premier jour avec une équipe coréenne en tournée.",
+   "me": "B",
+   "lines": [
+    {
+     "s": "A",
+     "ko": "안녕하세요! 처음 뵙겠습니다.",
+     "fr": "Bonjour ! Enchanté de faire votre connaissance."
+    },
+    {
+     "s": "B",
+     "ko": "안녕하세요. 저는 아르노예요.",
+     "fr": "Bonjour. Je suis Arnaud.",
+     "alt": [
+      "안녕하세요 저는 아르노입니다"
+     ]
+    },
+    {
+     "s": "A",
+     "ko": "아르노 씨, 반가워요. 무슨 일 하세요?",
+     "fr": "Ravi, Arnaud. Que faites-vous ?"
+    },
+    {
+     "s": "B",
+     "ko": "저는 기술감독이에요.",
+     "fr": "Je suis directeur technique.",
+     "alt": [
+      "기술 감독이에요",
+      "저는 기술감독입니다"
+     ]
+    },
+    {
+     "s": "A",
+     "ko": "아, 그래요? 어디에서 일해요?",
+     "fr": "Ah oui ? Où travaillez-vous ?"
+    },
+    {
+     "s": "B",
+     "ko": "몽쁠리에 오페라에서 일해요.",
+     "fr": "Je travaille à l'Opéra de Montpellier.",
+     "alt": [
+      "몽펠리에 오페라에서 일해요"
+     ]
+    },
+    {
+     "s": "A",
+     "ko": "와, 멋있어요!",
+     "fr": "Waouh, c'est génial !"
+    },
+    {
+     "s": "B",
+     "ko": "감사합니다. 잘 부탁드립니다.",
+     "fr": "Merci. Je compte sur vous."
+    }
+   ]
+  },
+  {
+   "id": "rA1b",
+   "lv": "A1",
+   "title": "Au café",
+   "ctx": "Tu commandes dans un café à Séoul.",
+   "me": "B",
+   "lines": [
+    {
+     "s": "A",
+     "ko": "어서 오세요. 뭐 드릴까요?",
+     "fr": "Bienvenue. Qu'est-ce que je vous sers ?"
+    },
+    {
+     "s": "B",
+     "ko": "아메리카노 한 잔 주세요.",
+     "fr": "Un americano, s'il vous plaît.",
+     "alt": [
+      "아메리카노 하나 주세요"
+     ]
+    },
+    {
+     "s": "A",
+     "ko": "따뜻한 거요, 아이스요?",
+     "fr": "Chaud ou glacé ?"
+    },
+    {
+     "s": "B",
+     "ko": "따뜻한 거 주세요.",
+     "fr": "Chaud, s'il vous plaît."
+    },
+    {
+     "s": "A",
+     "ko": "여기서 드세요?",
+     "fr": "C'est pour consommer sur place ?"
+    },
+    {
+     "s": "B",
+     "ko": "네, 여기서 마실게요.",
+     "fr": "Oui, je le bois ici.",
+     "alt": [
+      "네 여기서 먹을게요"
+     ]
+    },
+    {
+     "s": "A",
+     "ko": "사천오백 원입니다.",
+     "fr": "Ça fait 4 500 wons."
+    },
+    {
+     "s": "B",
+     "ko": "카드로 할게요.",
+     "fr": "Je paie par carte.",
+     "alt": [
+      "카드로 계산할게요"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rA1c",
+   "lv": "A1",
+   "title": "Dans les coulisses",
+   "ctx": "Une chanteuse invitée cherche son chemin au théâtre.",
+   "me": "B",
+   "lines": [
+    {
+     "s": "A",
+     "ko": "실례합니다. 무대가 어디예요?",
+     "fr": "Excusez-moi, où est la scène ?"
+    },
+    {
+     "s": "B",
+     "ko": "저기예요. 같이 가요.",
+     "fr": "C'est là-bas. Allons-y ensemble."
+    },
+    {
+     "s": "A",
+     "ko": "감사합니다. 화장실은요?",
+     "fr": "Merci. Et les toilettes ?"
+    },
+    {
+     "s": "B",
+     "ko": "화장실은 왼쪽에 있어요.",
+     "fr": "Les toilettes sont à gauche."
+    },
+    {
+     "s": "A",
+     "ko": "분장실도 가까워요?",
+     "fr": "La loge est proche aussi ?"
+    },
+    {
+     "s": "B",
+     "ko": "네, 분장실은 이 층에 있어요.",
+     "fr": "Oui, la loge est à cet étage."
+    },
+    {
+     "s": "A",
+     "ko": "정말 친절하시네요.",
+     "fr": "Vous êtes vraiment gentil."
+    },
+    {
+     "s": "B",
+     "ko": "아니에요. 공연 화이팅!",
+     "fr": "Pas du tout. Bon courage pour le spectacle !"
+    }
+   ]
+  },
+  {
+   "id": "rA1d",
+   "lv": "A1",
+   "title": "Quel temps fait-il ?",
+   "ctx": "Un collègue coréen te parle de la météo avant le montage.",
+   "me": "B",
+   "lines": [
+    {
+     "s": "A",
+     "ko": "오늘 날씨 어때요?",
+     "fr": "Quel temps fait-il aujourd'hui ?"
+    },
+    {
+     "s": "B",
+     "ko": "날씨가 좋아요. 따뜻해요.",
+     "fr": "Il fait beau. Il fait doux."
+    },
+    {
+     "s": "A",
+     "ko": "내일도 좋아요?",
+     "fr": "Demain aussi ?"
+    },
+    {
+     "s": "B",
+     "ko": "아니요, 내일은 비가 와요.",
+     "fr": "Non, demain il pleut."
+    },
+    {
+     "s": "A",
+     "ko": "아, 우산 있어요?",
+     "fr": "Ah, tu as un parapluie ?"
+    },
+    {
+     "s": "B",
+     "ko": "네, 우산 있어요.",
+     "fr": "Oui, j'ai un parapluie."
+    }
+   ]
+  },
+  {
+   "id": "rA2a",
+   "lv": "A2",
+   "title": "Réserver une table",
+   "ctx": "Tu appelles un restaurant de Séoul pour l'équipe.",
+   "me": "B",
+   "lines": [
+    {
+     "s": "A",
+     "ko": "네, 한강식당입니다.",
+     "fr": "Oui, restaurant Hangang, j'écoute."
+    },
+    {
+     "s": "B",
+     "ko": "안녕하세요. 오늘 저녁에 예약하고 싶어요.",
+     "fr": "Bonjour. Je voudrais réserver pour ce soir."
+    },
+    {
+     "s": "A",
+     "ko": "몇 분이세요?",
+     "fr": "Pour combien de personnes ?"
+    },
+    {
+     "s": "B",
+     "ko": "여섯 명이에요.",
+     "fr": "Six personnes.",
+     "alt": [
+      "6명이에요",
+      "여섯 명입니다"
+     ]
+    },
+    {
+     "s": "A",
+     "ko": "몇 시에 오실 거예요?",
+     "fr": "À quelle heure viendrez-vous ?"
+    },
+    {
+     "s": "B",
+     "ko": "공연이 끝나고 열 시쯤 갈 거예요.",
+     "fr": "Vers 22 h, après le spectacle.",
+     "alt": [
+      "공연 끝나고 열 시쯤 갈 거예요"
+     ]
+    },
+    {
+     "s": "A",
+     "ko": "열 시는 괜찮아요. 성함이 어떻게 되세요?",
+     "fr": "22 h, c'est possible. À quel nom ?"
+    },
+    {
+     "s": "B",
+     "ko": "아르노예요. 오페라 팀이에요.",
+     "fr": "Arnaud. C'est l'équipe de l'opéra."
+    },
+    {
+     "s": "A",
+     "ko": "네, 예약됐습니다.",
+     "fr": "C'est noté, c'est réservé."
+    },
+    {
+     "s": "B",
+     "ko": "감사합니다. 이따 봬요.",
+     "fr": "Merci, à tout à l'heure."
+    }
+   ]
+  },
+  {
+   "id": "rA2b",
+   "lv": "A2",
+   "title": "Chez le dentiste",
+   "ctx": "Tu appelles le cabinet pour un rendez-vous.",
+   "me": "B",
+   "lines": [
+    {
+     "s": "A",
+     "ko": "안녕하세요, 어디가 불편하세요?",
+     "fr": "Bonjour, qu'est-ce qui ne va pas ?"
+    },
+    {
+     "s": "B",
+     "ko": "이가 아파요. 어제부터 아팠어요.",
+     "fr": "J'ai mal à une dent. Depuis hier."
+    },
+    {
+     "s": "A",
+     "ko": "오늘 오후에 오실 수 있어요?",
+     "fr": "Pouvez-vous venir cet après-midi ?"
+    },
+    {
+     "s": "B",
+     "ko": "오늘은 리허설이 있어서 못 가요.",
+     "fr": "Aujourd'hui j'ai une répétition, je ne peux pas venir."
+    },
+    {
+     "s": "A",
+     "ko": "그럼 내일 아침 아홉 시는 어떠세요?",
+     "fr": "Alors demain à 9 h ?"
+    },
+    {
+     "s": "B",
+     "ko": "좋아요. 내일 아침에 갈게요.",
+     "fr": "Très bien, je viendrai demain matin."
+    },
+    {
+     "s": "A",
+     "ko": "치료받기 전에는 아무것도 드시지 마세요.",
+     "fr": "Avant le soin, ne mangez rien."
+    },
+    {
+     "s": "B",
+     "ko": "네, 알겠습니다. 아침을 안 먹을게요.",
+     "fr": "D'accord. Je ne prendrai pas de petit-déjeuner.",
+     "alt": [
+      "네 알겠습니다 아침 안 먹을게요"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rA2c",
+   "lv": "A2",
+   "title": "Le week-end dernier",
+   "ctx": "Un collègue te demande ce que tu as fait.",
+   "me": "B",
+   "lines": [
+    {
+     "s": "A",
+     "ko": "주말 잘 보냈어요?",
+     "fr": "Tu as passé un bon week-end ?"
+    },
+    {
+     "s": "B",
+     "ko": "네, 잘 보냈어요. 가족하고 바다에 갔어요.",
+     "fr": "Oui. Je suis allé à la mer en famille."
+    },
+    {
+     "s": "A",
+     "ko": "와, 좋았겠네요! 날씨는 어땠어요?",
+     "fr": "Ça devait être bien ! Et la météo ?"
+    },
+    {
+     "s": "B",
+     "ko": "조금 추웠지만 햇빛이 좋았어요.",
+     "fr": "Il faisait un peu froid, mais il y avait du soleil."
+    },
+    {
+     "s": "A",
+     "ko": "뭐 먹었어요?",
+     "fr": "Qu'est-ce que vous avez mangé ?"
+    },
+    {
+     "s": "B",
+     "ko": "해산물을 먹었어요. 정말 맛있었어요.",
+     "fr": "Des fruits de mer. C'était délicieux."
+    },
+    {
+     "s": "A",
+     "ko": "다음에 저도 가고 싶어요.",
+     "fr": "La prochaine fois, j'aimerais y aller aussi."
+    },
+    {
+     "s": "B",
+     "ko": "같이 가요! 제가 안내할게요.",
+     "fr": "Allons-y ensemble ! Je te servirai de guide."
+    }
+   ]
+  },
+  {
+   "id": "rA2d",
+   "lv": "A2",
+   "title": "Prendre le métro",
+   "ctx": "À Séoul, tu demandes le chemin du Seoul Arts Center. C'est toi qui commences.",
+   "me": "B",
+   "lines": [
+    {
+     "s": "B",
+     "ko": "실례합니다. 예술의전당에 어떻게 가요?",
+     "fr": "Excusez-moi, comment va-t-on au Seoul Arts Center ?"
+    },
+    {
+     "s": "A",
+     "ko": "지하철 3호선을 타세요.",
+     "fr": "Prenez la ligne 3 du métro."
+    },
+    {
+     "s": "B",
+     "ko": "어디에서 내려야 해요?",
+     "fr": "Où dois-je descendre ?"
+    },
+    {
+     "s": "A",
+     "ko": "남부터미널역에서 내리세요.",
+     "fr": "Descendez à la station Nambu Terminal."
+    },
+    {
+     "s": "B",
+     "ko": "얼마나 걸려요?",
+     "fr": "Combien de temps ça prend ?"
+    },
+    {
+     "s": "A",
+     "ko": "이십 분쯤 걸려요.",
+     "fr": "Environ vingt minutes."
+    },
+    {
+     "s": "B",
+     "ko": "도와주셔서 감사합니다.",
+     "fr": "Merci de votre aide."
+    }
+   ]
+  },
+  {
+   "id": "rB1a",
+   "lv": "B1",
+   "title": "Réunion de planning",
+   "ctx": "Réunion de production avec le metteur en scène coréen.",
+   "me": "B",
+   "lines": [
+    {
+     "s": "A",
+     "ko": "다음 주 일정에 대해 이야기해 볼까요?",
+     "fr": "On parle du planning de la semaine prochaine ?"
+    },
+    {
+     "s": "B",
+     "ko": "네, 월요일에 무대 설치를 시작할 예정이에요.",
+     "fr": "Oui, le montage du décor commence lundi."
+    },
+    {
+     "s": "A",
+     "ko": "조명은 언제 할 수 있어요?",
+     "fr": "Et les lumières, quand pourra-t-on les faire ?"
+    },
+    {
+     "s": "B",
+     "ko": "화요일 오후부터 조명 작업을 할 수 있어요.",
+     "fr": "On peut commencer les lumières mardi après-midi."
+    },
+    {
+     "s": "A",
+     "ko": "수요일에 리허설을 하고 싶은데 가능할까요?",
+     "fr": "J'aimerais répéter mercredi, c'est possible ?"
+    },
+    {
+     "s": "B",
+     "ko": "가능하긴 한데 무대 팀이 바빠서 저녁에 하는 게 좋겠어요.",
+     "fr": "C'est possible, mais l'équipe plateau est occupée : mieux vaut le soir."
+    },
+    {
+     "s": "A",
+     "ko": "알겠어요. 그럼 수요일 저녁 일곱 시로 해요.",
+     "fr": "Entendu. Alors mercredi à 19 h."
+    },
+    {
+     "s": "B",
+     "ko": "좋아요. 팀에 바로 알려 줄게요.",
+     "fr": "Parfait. Je préviens l'équipe tout de suite.",
+     "alt": [
+      "좋아요 팀에 바로 알려줄게요"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rB1b",
+   "lv": "B1",
+   "title": "Panne en répétition",
+   "ctx": "L'élévateur de scène tombe en panne pendant une répétition.",
+   "me": "B",
+   "lines": [
+    {
+     "s": "A",
+     "ko": "감독님, 큰일 났어요! 무대 리프트가 안 움직여요.",
+     "fr": "Chef, on a un problème ! L'élévateur de scène ne bouge plus."
+    },
+    {
+     "s": "B",
+     "ko": "진정하세요. 언제부터 그랬어요?",
+     "fr": "Calmez-vous. Depuis quand ?"
+    },
+    {
+     "s": "A",
+     "ko": "십 분 전부터요. 리허설을 멈춰야 할까요?",
+     "fr": "Depuis dix minutes. On arrête la répétition ?"
+    },
+    {
+     "s": "B",
+     "ko": "네, 안전 때문에 일단 멈추는 게 좋겠어요.",
+     "fr": "Oui, par sécurité, mieux vaut arrêter pour l'instant."
+    },
+    {
+     "s": "A",
+     "ko": "기술자를 불러야 할 것 같아요.",
+     "fr": "Je crois qu'il faut appeler le technicien."
+    },
+    {
+     "s": "B",
+     "ko": "제가 바로 전화할게요. 배우들은 삼십 분 쉬라고 해 주세요.",
+     "fr": "Je l'appelle tout de suite. Dites aux artistes de faire une pause de 30 minutes."
+    },
+    {
+     "s": "A",
+     "ko": "알겠습니다. 바로 전달할게요.",
+     "fr": "Entendu, je transmets tout de suite."
+    },
+    {
+     "s": "B",
+     "ko": "고마워요. 수리가 끝나면 다시 시작해요.",
+     "fr": "Merci. On reprendra une fois la réparation terminée."
+    }
+   ]
+  },
+  {
+   "id": "rB1c",
+   "lv": "B1",
+   "title": "Membre du jury",
+   "ctx": "Un ami coréen te demande de tes nouvelles.",
+   "me": "B",
+   "lines": [
+    {
+     "s": "A",
+     "ko": "요즘 어떻게 지내요? 바빠요?",
+     "fr": "Comment ça va en ce moment ? Tu es occupé ?"
+    },
+    {
+     "s": "B",
+     "ko": "네, 좀 바빠요. 학교에서 기술 감독 자격증 심사위원으로 초대받았어요.",
+     "fr": "Oui, assez. J'ai été invité comme membre du jury pour le diplôme de directeur technique dans une école.",
+     "alt": [
+      "학교에서 기술감독 자격증 심사위원으로 초대받았어요"
+     ]
+    },
+    {
+     "s": "A",
+     "ko": "와, 대단하네요! 언제예요?",
+     "fr": "Waouh, bravo ! C'est quand ?"
+    },
+    {
+     "s": "B",
+     "ko": "다음 달이에요. 학생들 발표를 듣고 평가해야 해요.",
+     "fr": "Le mois prochain. Je dois écouter les présentations des étudiants et les évaluer."
+    },
+    {
+     "s": "A",
+     "ko": "긴장돼요?",
+     "fr": "Tu es stressé ?"
+    },
+    {
+     "s": "B",
+     "ko": "조금요. 그래도 학생들을 도와줄 수 있어서 기뻐요.",
+     "fr": "Un peu. Mais je suis content de pouvoir aider les étudiants."
+    }
+   ]
+  },
+  {
+   "id": "rB1d",
+   "lv": "B1",
+   "title": "Ton parcours",
+   "ctx": "Interview pour un magazine coréen du spectacle.",
+   "me": "B",
+   "lines": [
+    {
+     "s": "A",
+     "ko": "원래 가수셨다고 들었어요.",
+     "fr": "On m'a dit que vous étiez chanteur à l'origine."
+    },
+    {
+     "s": "B",
+     "ko": "네, 오페라에서 노래했어요. 그다음에 기술 쪽으로 바꿨어요.",
+     "fr": "Oui, j'ai chanté à l'opéra. Ensuite, je suis passé à la technique."
+    },
+    {
+     "s": "A",
+     "ko": "왜 바꾸셨어요?",
+     "fr": "Pourquoi avoir changé ?"
+    },
+    {
+     "s": "B",
+     "ko": "무대 뒤에서 일하는 게 더 재미있었거든요.",
+     "fr": "Travailler en coulisses me plaisait davantage."
+    },
+    {
+     "s": "A",
+     "ko": "노래하던 경험이 지금 도움이 돼요?",
+     "fr": "Votre expérience de chanteur vous aide-t-elle aujourd'hui ?"
+    },
+    {
+     "s": "B",
+     "ko": "네, 가수들의 마음을 잘 이해할 수 있어서 많이 도움이 돼요.",
+     "fr": "Oui, beaucoup : je comprends bien ce que ressentent les chanteurs."
+    }
+   ]
+  },
+  {
+   "id": "rB2a",
+   "lv": "B2",
+   "title": "Négocier un budget",
+   "ctx": "Le producteur coréen veut réduire le budget du décor.",
+   "me": "B",
+   "lines": [
+    {
+     "s": "A",
+     "ko": "솔직히 말씀드리면 무대 예산을 이십 퍼센트 줄여야 할 것 같아요.",
+     "fr": "Pour être franc, il faudrait réduire le budget du décor de 20 %."
+    },
+    {
+     "s": "B",
+     "ko": "이해는 하지만 그렇게 줄이면 안전에 문제가 생길 수 있어요.",
+     "fr": "Je comprends, mais une telle réduction pourrait poser des problèmes de sécurité."
+    },
+    {
+     "s": "A",
+     "ko": "그럼 어떤 부분을 줄일 수 있을까요?",
+     "fr": "Alors, que pourrait-on réduire ?"
+    },
+    {
+     "s": "B",
+     "ko": "장식 요소를 단순하게 하면 십 퍼센트 정도는 절약할 수 있을 거예요.",
+     "fr": "En simplifiant les éléments décoratifs, on pourrait économiser environ 10 %."
+    },
+    {
+     "s": "A",
+     "ko": "나머지 십 퍼센트는요?",
+     "fr": "Et les 10 % restants ?"
+    },
+    {
+     "s": "B",
+     "ko": "투어 일정을 조정하면 운송비를 줄일 수 있다고 생각해요.",
+     "fr": "Je pense qu'en ajustant le calendrier de tournée, on peut réduire les frais de transport."
+    },
+    {
+     "s": "A",
+     "ko": "좋은 제안이네요. 검토해 보겠습니다.",
+     "fr": "C'est une bonne proposition. Nous allons l'étudier."
+    },
+    {
+     "s": "B",
+     "ko": "감사합니다. 자세한 견적을 내일까지 보내 드릴게요.",
+     "fr": "Merci. Je vous envoie un devis détaillé d'ici demain."
+    }
+   ]
+  },
+  {
+   "id": "rB2b",
+   "lv": "B2",
+   "title": "Annoncer une annulation",
+   "ctx": "Tu expliques à un partenaire pourquoi une représentation a été annulée.",
+   "me": "B",
+   "lines": [
+    {
+     "s": "A",
+     "ko": "공연이 취소됐다고 들었는데 무슨 일이에요?",
+     "fr": "J'ai appris que la représentation a été annulée, que s'est-il passé ?"
+    },
+    {
+     "s": "B",
+     "ko": "폭우 때문에 극장 지붕에서 물이 새서 관객 안전을 보장할 수 없었어요.",
+     "fr": "À cause des pluies torrentielles, le toit du théâtre fuyait : on ne pouvait pas garantir la sécurité du public."
+    },
+    {
+     "s": "A",
+     "ko": "관객들한테는 어떻게 알렸어요?",
+     "fr": "Comment avez-vous prévenu le public ?"
+    },
+    {
+     "s": "B",
+     "ko": "문자와 이메일로 알렸고 전액 환불해 드린다고 했어요.",
+     "fr": "Par SMS et par e-mail, en annonçant un remboursement intégral."
+    },
+    {
+     "s": "A",
+     "ko": "대체 공연은 계획하고 있어요?",
+     "fr": "Vous prévoyez une représentation de remplacement ?"
+    },
+    {
+     "s": "B",
+     "ko": "네, 다음 달에 추가 공연을 하기로 했어요.",
+     "fr": "Oui, nous avons décidé d'ajouter une représentation le mois prochain."
+    }
+   ]
+  },
+  {
+   "id": "rB2c",
+   "lv": "B2",
+   "title": "La culture du travail",
+   "ctx": "Discussion amicale sur le travail en Corée et en France.",
+   "me": "B",
+   "lines": [
+    {
+     "s": "A",
+     "ko": "한국은 야근이 많다고 하던데 프랑스는 어때요?",
+     "fr": "On dit qu'en Corée on fait beaucoup d'heures tardives. Et en France ?"
+    },
+    {
+     "s": "B",
+     "ko": "프랑스는 법으로 근무 시간이 정해져 있어서 상대적으로 적은 편이에요.",
+     "fr": "En France, la durée du travail est fixée par la loi, donc c'est plutôt moins."
+    },
+    {
+     "s": "A",
+     "ko": "그래도 공연 업계는 다르지 않아요?",
+     "fr": "Mais dans le spectacle, c'est différent, non ?"
+    },
+    {
+     "s": "B",
+     "ko": "맞아요. 공연 전에는 밤늦게까지 일하는 경우가 많아요.",
+     "fr": "C'est vrai. Avant une première, on travaille souvent tard le soir."
+    },
+    {
+     "s": "A",
+     "ko": "그럴 때 팀의 사기는 어떻게 유지해요?",
+     "fr": "Comment gardez-vous le moral de l'équipe dans ces moments-là ?"
+    },
+    {
+     "s": "B",
+     "ko": "일정을 미리 공유하고 쉬는 시간을 꼭 지키려고 해요.",
+     "fr": "J'essaie de partager le planning à l'avance et de toujours respecter les pauses."
+    }
+   ]
+  },
+  {
+   "id": "rC1a",
+   "lv": "C1",
+   "title": "Discours de clôture",
+   "ctx": "Soirée de clôture d'une coproduction franco-coréenne.",
+   "me": "B",
+   "lines": [
+    {
+     "s": "A",
+     "ko": "감독님, 한 말씀 부탁드립니다.",
+     "fr": "Monsieur le directeur, quelques mots, s'il vous plaît."
+    },
+    {
+     "s": "B",
+     "ko": "이 자리를 빌려 모든 분들께 진심으로 감사의 말씀을 드립니다.",
+     "fr": "Je profite de cette occasion pour remercier sincèrement chacun d'entre vous."
+    },
+    {
+     "s": "A",
+     "ko": "이번 공동 제작에서 가장 어려웠던 점은 무엇이었나요?",
+     "fr": "Qu'est-ce qui a été le plus difficile dans cette coproduction ?"
+    },
+    {
+     "s": "B",
+     "ko": "언어와 작업 방식의 차이였지만, 서로를 존중한 덕분에 극복할 수 있었습니다.",
+     "fr": "Les différences de langue et de méthodes, mais le respect mutuel nous a permis de les surmonter."
+    },
+    {
+     "s": "A",
+     "ko": "앞으로의 계획도 말씀해 주시겠어요?",
+     "fr": "Pouvez-vous nous parler de vos projets ?"
+    },
+    {
+     "s": "B",
+     "ko": "이번 협력을 발판으로 삼아 더 큰 무대에서 다시 만나기를 바랍니다.",
+     "fr": "J'espère que cette collaboration sera un tremplin pour nous retrouver sur une plus grande scène."
+    },
+    {
+     "s": "A",
+     "ko": "감동적인 말씀 감사합니다.",
+     "fr": "Merci pour ces mots émouvants."
+    },
+    {
+     "s": "B",
+     "ko": "다시 한번 모두 고생 많으셨습니다. 감사합니다.",
+     "fr": "Encore une fois, merci à tous pour votre travail."
+    }
+   ]
+  },
+  {
+   "id": "rC1b",
+   "lv": "C1",
+   "title": "Après la crise",
+   "ctx": "Débriefing après une représentation mouvementée.",
+   "me": "B",
+   "lines": [
+    {
+     "s": "A",
+     "ko": "어제 공연은 정말 우여곡절이 많았죠.",
+     "fr": "La représentation d'hier a connu bien des péripéties."
+    },
+    {
+     "s": "B",
+     "ko": "그러게요. 전원이 나갔을 때는 정말 아찔했어요.",
+     "fr": "En effet. Quand le courant a sauté, j'ai eu des sueurs froides."
+    },
+    {
+     "s": "A",
+     "ko": "그런데도 관객들은 눈치채지 못했어요. 어떻게 하신 거예요?",
+     "fr": "Pourtant, le public n'a rien remarqué. Comment avez-vous fait ?"
+    },
+    {
+     "s": "B",
+     "ko": "비상 매뉴얼을 미리 숙지해 둔 덕분에 침착하게 대응할 수 있었습니다.",
+     "fr": "Comme nous connaissions le manuel d'urgence, nous avons pu réagir calmement."
+    },
+    {
+     "s": "A",
+     "ko": "역시 유비무환이네요.",
+     "fr": "Comme on dit : 유비무환, mieux vaut prévenir."
+    },
+    {
+     "s": "B",
+     "ko": "맞습니다. 이번 일을 계기로 점검 절차를 더 보완하려고 합니다.",
+     "fr": "Exactement. Nous allons en profiter pour renforcer nos procédures de contrôle."
+    }
+   ]
+  },
+  {
+   "id": "rC1c",
+   "lv": "C1",
+   "title": "Défendre un projet",
+   "ctx": "Présentation devant une fondation culturelle coréenne.",
+   "me": "B",
+   "lines": [
+    {
+     "s": "A",
+     "ko": "이 프로젝트가 왜 지원받아야 한다고 생각하십니까?",
+     "fr": "Pourquoi ce projet mériterait-il d'être soutenu ?"
+    },
+    {
+     "s": "B",
+     "ko": "두 나라의 예술가들이 함께 창작하는 드문 기회이기 때문입니다.",
+     "fr": "Parce que c'est une occasion rare pour des artistes des deux pays de créer ensemble."
+    },
+    {
+     "s": "A",
+     "ko": "예산이 다소 과다하다는 지적도 있는데요.",
+     "fr": "Certains trouvent le budget un peu excessif."
+    },
+    {
+     "s": "B",
+     "ko": "그 우려는 충분히 이해합니다만, 대부분은 안전 설비에 쓰이는 비용입니다.",
+     "fr": "Je comprends tout à fait cette inquiétude, mais l'essentiel va aux équipements de sécurité."
+    },
+    {
+     "s": "A",
+     "ko": "장기적인 효과는 무엇이라고 보십니까?",
+     "fr": "Quels effets à long terme envisagez-vous ?"
+    },
+    {
+     "s": "B",
+     "ko": "젊은 기술 인력을 양성하는 데 크게 기여할 것이라고 확신합니다.",
+     "fr": "Je suis convaincu qu'il contribuera largement à former de jeunes techniciens."
+    }
+   ]
+  }
+ ]
 }

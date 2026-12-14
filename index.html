@@ -231,6 +231,22 @@ details.cd input{width:22px;height:22px;flex:none;margin-top:1px}
 .empty .emo{font-size:40px;display:block;opacity:.8}
 @media(max-width:600px){.scene .greet{max-width:100%;padding-bottom:96px}.proverb{max-width:80%}.wod{grid-template-columns:auto minmax(0,1fr)}.wod .ib{display:none}}
 @media(prefers-reduced-motion:reduce){.pop,.petal{display:none}.stamp{animation:none}}
+/* jeu de rôle */
+.rlog{display:grid;gap:10px;margin:12px 0 20px}
+.rb{position:relative;max-width:88%;padding:12px 14px 12px 14px;border-radius:18px;border:1px solid var(--line);background:var(--paper)}
+.rb.them{justify-self:start;border-bottom-left-radius:6px;padding-right:48px}
+.rb.me{justify-self:end;background:var(--mint);border-bottom-right-radius:6px}
+.rb.cur{justify-self:stretch;max-width:none;background:var(--paper);border:2px dashed var(--red)}
+.rb .k{font-size:19px;line-height:1.4}.rb .f{font-size:14px;color:var(--soft)}
+.rb.blur .k,.rb.blur .f{filter:blur(6px);user-select:none;cursor:pointer}
+.rb .sc{font-size:13px;font-weight:700;color:var(--ok);margin-top:4px}.rb .sc.mid{color:var(--warn)}.rb .sc.low{color:var(--err)}
+.rsay{position:absolute;top:6px;right:6px;width:38px;height:38px;border-radius:50%;font-size:17px}
+.rsay:hover{background:var(--chip)}
+.rbar{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;position:sticky;bottom:calc(64px + env(safe-area-inset-bottom));background:var(--bg);padding:10px 0}
+.btn.mic{min-width:190px;font-size:18px}
+.btn.mic.on{background:var(--err);animation:rpulse 1s infinite}
+@keyframes rpulse{50%{opacity:.65}}
+@media (prefers-reduced-motion:reduce){.btn.mic.on{animation:none}}
 </style>
 </head>
 <body>
@@ -301,7 +317,7 @@ details.cd input{width:22px;height:22px;flex:none;margin-top:1px}
 <!-- ===== ÉCOUTE ===== -->
 <section class="view" id="v-ecoute">
  <h1>Écoute</h1>
- <p class="sub">Entraîne ton oreille : dialogues, dictée, vitesse progressive, sons proches et shadowing.</p>
+ <p class="sub">Entraîne ton oreille et ta voix : dialogues, jeu de rôle, dictée, vitesse progressive, sons proches et shadowing.</p>
  <div class="chips" id="elv"></div>
  <div id="ebody"></div>
 </section>
@@ -703,12 +719,13 @@ function renderEcoute(){if(!EC){$('#ebody').innerHTML='<p class="empty">Chargeme
  if(EMODE==='menu'){const done=Object.keys(DLG).length;
   $('#ebody').innerHTML=`<div class="ecards">
    <button class="mode m1" data-em="dlg"><span class="emo">💬</span><div><b>Mini-dialogues</b><span>${EC.dialogues.length} scènes à deux voix · ${done} faites</span></div></button>
+   <button class="mode m2" data-em="role"><span class="emo">🗣️</span><div><b>Jeu de rôle</b><span>${((EC.roles||[]).length)} conversations à voix haute, par niveau</span></div></button>
    <button class="mode m2" data-em="dict"><span class="emo">✍️</span><div><b>Dictée</b><span>Écoute une phrase et écris-la</span></div></button>
    <button class="mode m3" data-em="prog"><span class="emo">🐢</span><div><b>Écoute progressive</b><span>Lent, normal, puis rapide</span></div></button>
    <button class="mode m4" data-em="pair"><span class="emo">👂</span><div><b>Oreille fine</b><span>Distinguer les sons proches</span></div></button>
    <button class="mode m1" data-em="shadow"><span class="emo">🎙️</span><div><b>Shadowing</b><span>Écoute, répète, ${SRec?'note ta prononciation':'compare'}</span></div></button>
    <button class="mode m3" data-em="test"><span class="emo">🎯</span><div><b>Test de niveau</b><span>${lastTest()?'Dernier : '+(lastTest().lv||'avant A1')+' le '+new Date(lastTest().t).toLocaleDateString('fr-FR'):'≈ 15 min · une fois par mois'}</span></div></button></div>`;return}
- if(EMODE==='dlg')return dlgList();if(EMODE==='dict')return dictee();if(EMODE==='prog')return progressive();if(EMODE==='pair')return pairs();if(EMODE==='shadow')return shadow();if(EMODE==='test')return testIntro()}
+ if(EMODE==='dlg')return dlgList();if(EMODE==='role')return RP&&RP.st!=='start'?drawRole():roleList();if(EMODE==='dict')return dictee();if(EMODE==='prog')return progressive();if(EMODE==='pair')return pairs();if(EMODE==='shadow')return shadow();if(EMODE==='test')return testIntro()}
 const backBtn='<button class="btn sm" data-em="menu">← Retour</button>';
 function dlgList(){const L=EC.dialogues.filter(d=>ELV==='Tous'||d.lv===ELV);
  $('#ebody').innerHTML=`<div class="player">${backBtn}</div><div class="dlist">${L.map(d=>`<button class="dcard" data-dlg="${d.id}"><span class="lvbig">${d.lv}</span><div><b>${esc(d.title)}</b><span>${esc(d.ctx)}</span></div>${DLG[d.id]?`<span class="ok">✓ ${DLG[d.id].best}/${d.qs.length}</span>`:''}</button>`).join('')||'<p class="empty">Pas encore de dialogue à ce niveau.</p>'}</div>`}
@@ -800,6 +817,74 @@ function shadow(next){if(!SH||next)SH={it:pickS(),url:null};const it=SH.it;if(!i
     REC.onstop=()=>{stream.getTracks().forEach(x=>x.stop());SH.url=URL.createObjectURL(new Blob(chunks,{type:REC.mimeType||'audio/webm'}));$('#sme').disabled=false;$('#scmp').disabled=false;$('#srec').textContent='🎙️ Recommencer';$('#sfb').textContent='Enregistré. Compare avec le modèle.'};
     REC.start();$('#srec').textContent='⏹ Arrêter';$('#sfb').textContent='Parle maintenant…';setTimeout(()=>{if(REC&&REC.state==='recording')REC.stop()},Math.max(4000,t.length*500))}
    catch(e){$('#sfb').textContent='Micro refusé : autorise le micro pour cette appli dans Chrome.'}}}}
+/* jeu de rôle */
+let ROLE=LS.get('role',{}),RP=null;
+const LVO=l=>LVS.indexOf(l);
+function roleAll(){const R=((EC&&EC.roles)||[]).map(r=>({...r,conv:1})),D=((EC&&EC.dialogues)||[]).map(d=>({...d,me:'B'}));return R.concat(D)}
+function roleStop(){if(RP){RP.tok++;try{RP.R&&RP.R.abort()}catch(_){}}try{speechSynthesis.cancel()}catch(_){}}
+function roleList(){roleStop();RP=null;const L=roleAll().filter(d=>ELV==='Tous'||d.lv===ELV).sort((a,b)=>LVO(a.lv)-LVO(b.lv));const C=L.filter(d=>d.conv),D=L.filter(d=>!d.conv);
+ const card=d=>`<button class="dcard" data-role="${d.id}"><span class="lvbig">${d.lv}</span><div><b>${esc(d.title)}</b><span>${esc(d.ctx)}</span></div>${ROLE[d.id]?`<span class="ok">✓ ${ROLE[d.id].best} %</span>`:''}</button>`;
+ $('#ebody').innerHTML=`<div class="player">${backBtn}</div><p class="sub">Ton interlocuteur parle, tu réponds à voix haute en coréen. Choisis ton niveau avec les pastilles en haut.</p>${SRec?'':'<p class="sub">⚠️ La reconnaissance vocale n’est pas disponible ici : tu pourras t’auto-évaluer.</p>'}
+ <h2>Conversations <span class="pill">${C.length}</span></h2><div class="dlist">${C.map(card).join('')||'<p class="empty">Pas encore de conversation à ce niveau.</p>'}</div>
+ ${D.length?`<h2>Rejouer les mini-dialogues <span class="pill">${D.length}</span></h2><div class="dlist">${D.map(card).join('')}</div>`:''}`}
+function openRole(id,me){const d=roleAll().find(x=>x.id===id);if(!d)return roleList();roleStop();const lo=LVO(d.lv)<=1;
+ RP={d,me:me||d.me||'B',i:0,log:[],tok:(RP?RP.tok:0)+1,help:RP&&RP.d===d?RP.help:(lo?'ko':'fr'),them:RP&&RP.d===d?RP.them:LVO(d.lv)===0,auto:LS.get('roleauto',true),st:'start',msg:'',got:null,tries:0,hint:false};drawRole()}
+function partnerOf(){return RP.me==='A'?'B':'A'}
+function drawRole(){if(EMODE!=='role')return;if(!RP)return roleList();const {d}=RP;const ln=d.lines[RP.i],mine=ln&&ln.s===RP.me;
+ const tg=(id,on,a,b)=>`<span class="speeds" id="${id}"><button data-v="1" class="${on?'on':''}">${a}</button><button data-v="0" class="${on?'':'on'}">${b}</button></span>`;
+ const bub=(e,k)=>e.me?`<div class="rb me"><div class="k ko">${esc(e.got||e.ko)}</div>${e.got&&e.sc<.999?`<div class="f">Attendu : <span class="ko">${esc(e.ko)}</span></div>`:''}<div class="f">${esc(e.fr)}</div><div class="sc ${e.sc>=.75?'':e.sc>=.5?'mid':'low'}">${e.skip?'⏭ passée':Math.round(e.sc*100)+' %'}${e.hint?' · 💡':''}</div></div>`
+  :`<div class="rb them${RP.them||e.open?'':' blur'}" data-rbo="${k}"><button class="rsay" data-rsay="${k}" aria-label="Réécouter">🔊</button><div class="k ko">${esc(e.ko)}</div><div class="f">${esc(e.fr)}</div></div>`;
+ let cur='';
+ if(RP.st==='done'){const M=RP.log.filter(e=>e.me),avg=M.length?M.reduce((s,e)=>s+(e.skip?0:e.sc*(e.hint?.8:1)),0)/M.length:0,p=Math.round(avg*100);
+  cur=`<div class="qcard"><div class="emo" style="font-size:54px">${p>=85?'🎉':p>=60?'👏':'💪'}</div><div class="big">${p} %</div><p class="sub">${p>=85?'참 잘했어요 ! Conversation réussie.':p>=60?'Bien ! Rejoue-la pour gagner en fluidité.':'Rejoue-la avec l’aide en coréen, puis sans.'}</p>
+   <div class="player" style="justify-content:center"><button class="btn pri" id="ragain">🔁 Rejouer</button><button class="btn" id="rswap">⇄ Jouer l’autre rôle</button><button class="btn" data-em="role">Autre conversation</button></div></div>`}
+ else if(RP.st==='start')cur=`<div class="qcard"><p class="sub">Tu joues <b class="who ${RP.me}" style="display:inline-grid;width:26px;height:26px;font-size:13px;vertical-align:middle">${RP.me}</b>. ${SRec?'Quand c’est ton tour, touche 🎙️ et parle.':'Dis ta réplique à voix haute, puis vérifie.'}</p><button class="btn pri bigplay" id="rgo">▶ Commencer</button></div>`;
+ else if(mine){const showKo=RP.help==='ko'||RP.hint||RP.st==='retry';
+  cur=`<div class="rb me cur"><div class="f"><b>À toi :</b> ${esc(ln.fr)}</div>${showKo?`<div class="k ko">${esc(ln.ko)}</div>`:''}
+   ${RP.got?`<div class="f">Compris : <span class="ko">${esc(RP.got)}</span></div>`:''}<div class="fb" id="rfb">${RP.msg}</div></div>
+   <div class="rbar">${RP.st==='self'?`<button class="btn ok" id="rself1">✅ Je l’ai bien dit</button><button class="btn" id="rself0">🔁 À revoir</button>`
+   :`<button class="btn pri mic${RP.st==='listen'?' on':''}" id="rmic">${RP.st==='listen'?'🔴 J’écoute…':'🎙️ Répondre'}</button>${RP.st==='retry'?'<button class="btn" id="rkeep">Continuer →</button>':''}`}
+   ${showKo?'':'<button class="btn" id="rhint">💡 Indice</button>'}<button class="btn" id="rmod">🔊 Modèle</button><button class="btn" id="rskip">⏭ Passer</button></div>`}
+ $('#ebody').innerHTML=`<div class="player">${backBtn.replace('menu','role')}<span class="lvtag">${d.lv}</span><b style="font-size:18px">${esc(d.title)}</b></div>
+ <p class="sub">${esc(d.ctx)}</p>
+ <div class="player">${tg('rhelp',RP.help==='ko','🇰🇷 Aide en coréen','🇫🇷 Français seul')}${tg('rthem',RP.them,'👀 Voir ses répliques','👂 Écoute seule')}${SRec?tg('rauto',RP.auto,'🎧 Mains libres','✋ Micro manuel'):''}</div>
+ <div class="rlog">${RP.log.map(bub).join('')}${cur}</div>`;
+ const b=(id,f)=>{const e=$('#'+id);if(e)e.onclick=f};
+ const tgl=(id,f)=>{const e=$('#'+id);if(e)e.onclick=ev=>{const x=ev.target.closest('[data-v]');if(x){f(x.dataset.v==='1');drawRole()}}};
+ tgl('rhelp',v=>RP.help=v?'ko':'fr');tgl('rthem',v=>RP.them=v);tgl('rauto',v=>{RP.auto=v;LS.set('roleauto',v)});
+ b('rgo',()=>{RP.st='run';roleStep()});b('ragain',()=>openRole(d.id,RP.me));b('rswap',()=>openRole(d.id,RP.me==='A'?'B':'A'));
+ b('rmic',()=>{if(RP.st==='listen'){try{RP.R.stop()}catch(_){}}else roleListen()});
+ b('rhint',()=>{RP.hint=true;drawRole()});b('rmod',()=>speakP(clean(ln.ko),{rate:ESPEED}));
+ b('rskip',()=>roleAccept(0,null,true));b('rkeep',()=>roleAccept(RP.sc||0,RP.got));
+ b('rself1',()=>roleAccept(1,null));b('rself0',()=>roleAccept(.4,null));
+ $$('[data-rsay]').forEach(x=>x.onclick=ev=>{ev.stopPropagation();const e=RP.log[+x.dataset.rsay];speakP(clean(e.ko),{...twoVoices()[e.s],rate:ESPEED})});
+ $$('.rb.blur').forEach(x=>x.onclick=()=>{RP.log[+x.dataset.rbo].open=1;drawRole()});
+ const lg=$('.rlog');if(lg&&RP.st!=='start'){const last=lg.lastElementChild;last&&last.scrollIntoView({block:'center',behavior:'smooth'})}}
+async function roleStep(){const tok=RP.tok,{d}=RP,V=twoVoices();
+ while(RP&&RP.tok===tok&&RP.i<d.lines.length){const ln=d.lines[RP.i];
+  if(ln.s===RP.me){RP.st='turn';RP.msg='';RP.got=null;RP.tries=0;RP.hint=false;drawRole();
+   if(RP.auto&&SRec&&navigator.onLine){await new Promise(r=>setTimeout(r,350));if(RP&&RP.tok===tok&&RP.st==='turn')roleListen()}return}
+  RP.log.push({s:ln.s,ko:ln.ko,fr:ln.fr});RP.i++;RP.st='run';drawRole();await speakP(clean(ln.ko),{...V[ln.s],rate:ESPEED});await new Promise(r=>setTimeout(r,250))}
+ if(RP&&RP.tok===tok)roleFinish()}
+function roleTargets(ln){return [ln.ko,...(ln.alt||[])].map(clean)}
+function roleListen(){const ln=RP.d.lines[RP.i];if(!SRec||!navigator.onLine){RP.st='self';RP.hint=true;RP.msg=SRec?'Hors connexion, la reconnaissance vocale ne marche pas : dis la phrase, puis compare.':'Dis la phrase à voix haute, puis compare.';drawRole();return}
+ const tok=RP.tok,R=new SRec();RP.R=R;R.lang='ko-KR';R.interimResults=false;R.maxAlternatives=5;let got=false;
+ R.onresult=e=>{if(!RP||RP.tok!==tok)return;got=true;const alts=[...e.results[0]].map(a=>a.transcript),T=roleTargets(ln);
+  let best=['',0];alts.forEach(a=>T.forEach(t=>{const s=sim(t,a);if(s>best[1])best=[a,s]}));if(!best[0])best=[alts[0]||'',0];
+  RP.tries++;RP.got=best[0];RP.sc=best[1];
+  if(best[1]>=.75){pop(pick(YAY));roleAccept(best[1],best[0])}
+  else{RP.st='retry';RP.msg=`<b>${Math.round(best[1]*100)} %</b> — ${best[1]>=.5?'presque ! Réécoute le modèle et réessaie.':'pas encore reconnu. Écoute le modèle, puis réessaie.'}`;drawRole()}};
+ R.onerror=e=>{if(!RP||RP.tok!==tok)return;got=true;if(e.error==='network'){RP.st='self';RP.hint=true;RP.msg='Pas de réseau : dis la phrase, puis compare.'}else{RP.st=RP.tries?'retry':'turn';RP.msg=e.error==='not-allowed'?'Micro refusé : autorise le micro pour cette appli dans Chrome.':'Je n’ai rien entendu. Touche 🎙️ et réessaie.'}drawRole()};
+ R.onend=()=>{if(!RP||RP.tok!==tok)return;if(!got){RP.st=RP.tries?'retry':'turn';RP.msg='Je n’ai rien entendu. Touche 🎙️ et réessaie.';drawRole()}};
+ try{speechSynthesis.cancel();R.start();RP.st='listen';RP.msg='Parle maintenant…';drawRole()}catch(e){RP.st='turn';drawRole()}}
+function roleAccept(sc,got,skip){const ln=RP.d.lines[RP.i];RP.log.push({s:ln.s,ko:ln.ko,fr:ln.fr,me:1,sc,got,hint:RP.hint&&RP.help!=='ko',skip:!!skip});RP.i++;RP.st='run';RP.got=null;RP.msg='';drawRole();setTimeout(()=>{if(RP&&RP.st==='run')roleStep()},450)}
+function roleFinish(){const {d}=RP,M=RP.log.filter(e=>e.me);RP.st='done';
+ const avg=M.length?M.reduce((s,e)=>s+(e.skip?0:e.sc*(e.hint?.8:1)),0)/M.length:0,p=Math.round(avg*100);
+ if(SRec)rec('pro',d.lv,avg,{w:.5});const prev=ROLE[d.id];ROLE[d.id]={best:Math.max(p,prev?prev.best:0),t:Date.now()};LS.set('role',ROLE);
+ const T=today(),Lg=LOG[T]||(LOG[T]={r:0,ok:0,n:0});Lg.r+=M.length;Lg.ok+=M.filter(e=>!e.skip&&e.sc>=.75).length;saveAll();
+ if(p>=85)confetti(18);drawRole()}
+document.addEventListener('click',e=>{if(RP&&e.target.closest('[data-em],[data-elv],.tabs a')){roleStop();RP=null}},true);
+document.addEventListener('click',e=>{const r=e.target.closest('[data-role]');if(r){openRole(r.dataset.role);window.scrollTo(0,0)}});
 /* niveaux */
 const RDAYS=[20780,20781];let RESTORE=false;
 function restCount(k,L){const lv=k==='pair'?'A1':L;return RDAYS.filter(d=>(EV.days||{})[d+'|'+k+'|'+lv]).length}
