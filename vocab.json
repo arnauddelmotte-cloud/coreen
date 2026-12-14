@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-14",
  "lastCourse": 18,
  "canvasUrl": "https://preply.com/fr/canvas/10874778/8404649?canvas_source=learner_home_lesson_materials",
  "cours": [
@@ -302,6 +302,12 @@
      "c": "7",
      "ic": "⏰",
      "lv": "A1"
+    },
+    {
+     "ko": "초대받다 / 초대받았어요",
+     "fr": "Être invité / j'ai été invité",
+     "ic": "💌",
+     "lv": "A2"
     }
    ]
   },
@@ -1415,6 +1421,18 @@
      "c": "18",
      "ic": "❌",
      "lv": "A2"
+    },
+    {
+     "ko": "심사위원",
+     "fr": "Membre du jury",
+     "ic": "🧑‍⚖️",
+     "lv": "B2"
+    },
+    {
+     "ko": "자격증",
+     "fr": "Diplôme, certification",
+     "ic": "📜",
+     "lv": "B1"
     }
    ]
   },
@@ -1674,6 +1692,12 @@
      "c": "18",
      "ic": "✋",
      "lv": "B1"
+    },
+    {
+     "ko": "학교에서 기술 감독 자격증 심사위원으로 초대받았어요",
+     "fr": "J'ai été invité comme membre du jury pour le diplôme de directeur technique dans une école",
+     "ic": "🎓",
+     "lv": "B1"
     }
    ]
   },
@@ -1897,6 +1921,12 @@
      "fr": "Je dois apprendre à mieux dire non",
      "c": "18",
      "ic": "💪",
+     "lv": "B1"
+    },
+    {
+     "ko": "오늘은 치과에서 치료받아야 해서 아침을 못 먹었어요",
+     "fr": "Aujourd'hui, je n'ai pas pu prendre de petit-déjeuner parce que je dois me faire soigner chez le dentiste",
+     "ic": "🦷",
      "lv": "B1"
     }
    ]
@@ -2598,6 +2628,30 @@
      "c": "18",
      "ic": "🫧",
      "lv": "B1"
+    },
+    {
+     "ko": "학교",
+     "fr": "École",
+     "ic": "🏫",
+     "lv": "A1"
+    },
+    {
+     "ko": "치과",
+     "fr": "Dentiste (cabinet dentaire)",
+     "ic": "🦷",
+     "lv": "A2"
+    },
+    {
+     "ko": "치료받다",
+     "fr": "Recevoir des soins, se faire soigner",
+     "ic": "🩺",
+     "lv": "B1"
+    },
+    {
+     "ko": "아침(을) 먹다",
+     "fr": "Prendre le petit-déjeuner",
+     "ic": "🍳",
+     "lv": "A1"
     }
    ]
   },
@@ -3382,6 +3436,14 @@
      "tr": "J'ai dû aider",
      "c": "18",
      "ic": "😓",
+     "lv": "A2"
+    },
+    {
+     "form": "-아/어야 해서",
+     "sens": "Parce que je dois…",
+     "ex": "치료받아야 해서 아침을 못 먹었어요",
+     "tr": "Comme je dois me faire soigner, je n'ai pas pu manger le matin",
+     "ic": "🔗",
      "lv": "A2"
     }
    ]
