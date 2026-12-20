@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15",
- "lastCourse": 20,
+ "updated": "2026-12-20",
+ "lastCourse": 21,
  "canvasUrl": "https://preply.com/fr/canvas/10874778/8404649?canvas_source=learner_home_lesson_materials",
  "cours": [
   {
@@ -102,6 +102,11 @@
    "n": 20,
    "date": "14/12",
    "topic": "Nouveau spectacle, jury, chœur d'enfants, fierté et responsabilité"
+  },
+  {
+   "n": 21,
+   "date": "19/12",
+   "topic": "Projets, fin du spectacle le 28/12, équipe technique, repos à partir de mai"
   }
  ],
  "sections": [
@@ -274,7 +279,7 @@
     {
      "ko": "인영씨는요?",
      "fr": "Et toi, In-young ?",
-     "c": "16·17",
+     "c": "16·17·21",
      "ic": "👉",
      "lv": "A1"
     },
@@ -385,7 +390,7 @@
     {
      "ko": "저도 공감해요",
      "fr": "Je comprends ce que tu ressens",
-     "c": "6·9",
+     "c": "6·9·21",
      "ic": "🫂",
      "lv": "A2"
     },
@@ -689,6 +694,34 @@
      "c": "20",
      "ic": "🤝",
      "lv": "A2"
+    },
+    {
+     "ko": "쉽지 않을 거예요",
+     "fr": "Ça ne va pas être facile",
+     "c": "21",
+     "ic": "😬",
+     "lv": "A2"
+    },
+    {
+     "ko": "없는 것보다는 낫네요",
+     "fr": "C'est mieux que rien",
+     "c": "21",
+     "ic": "👍",
+     "lv": "B1"
+    },
+    {
+     "ko": "정말 쉽지 않았어요",
+     "fr": "Ce n'était vraiment pas facile",
+     "c": "21",
+     "ic": "😮‍💨",
+     "lv": "A2"
+    },
+    {
+     "ko": "다음에 사진 있길 바라요",
+     "fr": "J'espère qu'il y aura des photos la prochaine fois",
+     "c": "21",
+     "ic": "📸",
+     "lv": "B1"
     }
    ]
   },
@@ -1053,6 +1086,20 @@
      "c": "20",
      "ic": "🌪️",
      "lv": "B2"
+    },
+    {
+     "ko": "지지하다",
+     "fr": "Soutenir (quelqu'un, une cause)",
+     "c": "21",
+     "ic": "🤝",
+     "lv": "B1"
+    },
+    {
+     "ko": "할 수 있어요!",
+     "fr": "Tu peux le faire !",
+     "c": "21",
+     "ic": "💪",
+     "lv": "A1"
     }
    ]
   },
@@ -1141,7 +1188,7 @@
     {
      "ko": "지휘자",
      "fr": "Chef d'orchestre",
-     "c": "13",
+     "c": "13·21",
      "ic": "🎼",
      "lv": "B1"
     },
@@ -1360,6 +1407,20 @@
      "fr": "Pour l'instant, il n'y a plus d'équipe d'opéra qui vient ici",
      "c": "20",
      "ic": "🏛️",
+     "lv": "B1"
+    },
+    {
+     "ko": "준비할 수 있었어요",
+     "fr": "On a pu le préparer",
+     "c": "21",
+     "ic": "✅",
+     "lv": "A2"
+    },
+    {
+     "ko": "무대 장식",
+     "fr": "Décor de scène",
+     "c": "21",
+     "ic": "🎨",
      "lv": "B1"
     }
    ]
@@ -1731,6 +1792,20 @@
      "c": "20",
      "ic": "🎮",
      "lv": "A2"
+    },
+    {
+     "ko": "보안 요원",
+     "fr": "Agent de sécurité",
+     "c": "21",
+     "ic": "🛡️",
+     "lv": "B1"
+    },
+    {
+     "ko": "한 개 빼고 모든 문을 닫았어요",
+     "fr": "On a fermé toutes les portes sauf une",
+     "c": "21",
+     "ic": "🚪",
+     "lv": "B1"
     }
    ]
   },
@@ -2087,6 +2162,34 @@
      "c": "20",
      "ic": "🎖️",
      "lv": "B1"
+    },
+    {
+     "ko": "총괄 매니저",
+     "fr": "Directeur·rice général·e",
+     "c": "21",
+     "ic": "👔",
+     "lv": "B1"
+    },
+    {
+     "ko": "끝나지 않았어요",
+     "fr": "Ce n'est pas fini",
+     "c": "21",
+     "ic": "⏳",
+     "lv": "A2"
+    },
+    {
+     "ko": "인영씨한테 말한 것처럼",
+     "fr": "Comme je l'ai dit à In-young",
+     "c": "21",
+     "ic": "💬",
+     "lv": "B1"
+    },
+    {
+     "ko": "기술팀은 정말 훌륭해요",
+     "fr": "L'équipe technique est vraiment formidable",
+     "c": "21",
+     "ic": "🔧",
+     "lv": "A2"
     }
    ]
   },
@@ -2415,6 +2518,48 @@
      "c": "20",
      "ic": "⛸️",
      "lv": "A2"
+    },
+    {
+     "ko": "어떻게 될지 몰라요",
+     "fr": "Je ne sais pas comment ça va se passer",
+     "c": "21",
+     "ic": "🤷",
+     "lv": "B1"
+    },
+    {
+     "ko": "가족들 보러 갈 거예요",
+     "fr": "Je vais aller voir ma famille",
+     "c": "21",
+     "ic": "👨‍👩‍👧",
+     "lv": "A2"
+    },
+    {
+     "ko": "오월부터 쉴 거예요",
+     "fr": "Je me reposerai à partir de mai",
+     "c": "21",
+     "ic": "🌸",
+     "lv": "A2"
+    },
+    {
+     "ko": "쉬어야 해요",
+     "fr": "Je dois me reposer",
+     "c": "21",
+     "ic": "🛌",
+     "lv": "A2"
+    },
+    {
+     "ko": "프랑스어랑 스페인어는 정말 비슷해요",
+     "fr": "Le français et l'espagnol sont vraiment proches",
+     "c": "21",
+     "ic": "🇫🇷",
+     "lv": "A2"
+    },
+    {
+     "ko": "한국어로 말하는 게 정말 좋아요",
+     "fr": "J'aime vraiment parler coréen",
+     "c": "21",
+     "ic": "🇰🇷",
+     "lv": "A2"
     }
    ]
   },
@@ -2587,7 +2732,7 @@
     {
      "ko": "드디어",
      "fr": "Enfin",
-     "c": "12·20",
+     "c": "12·20·21",
      "ic": "🏁",
      "lv": "A1"
     },
@@ -2636,7 +2781,7 @@
     {
      "ko": "매일 / 맨날",
      "fr": "Tous les jours",
-     "c": "5",
+     "c": "5·21",
      "ic": "🔂",
      "lv": "A1"
     },
@@ -2664,7 +2809,7 @@
     {
      "ko": "시간이 필요해요",
      "fr": "Il faut du temps",
-     "c": "10·16",
+     "c": "10·16·21",
      "ic": "⏳",
      "lv": "A1"
     },
@@ -2764,6 +2909,41 @@
      "fr": "Mars et avril",
      "c": "20",
      "ic": "🌸",
+     "lv": "A1"
+    },
+    {
+     "ko": "3개월 정도 예상해요",
+     "fr": "Je m'attends à environ trois mois",
+     "c": "21",
+     "ic": "⏳",
+     "lv": "B1"
+    },
+    {
+     "ko": "정도",
+     "fr": "Environ (après un nombre)",
+     "c": "21",
+     "ic": "≈",
+     "lv": "A2"
+    },
+    {
+     "ko": "이후 / 그 후",
+     "fr": "Après / après ça",
+     "c": "21",
+     "ic": "➡️",
+     "lv": "A2"
+    },
+    {
+     "ko": "지금 이 공연은 십이월 이십팔일에 끝날 거예요",
+     "fr": "Ce spectacle se termine le 28 décembre",
+     "c": "21",
+     "ic": "🎭",
+     "lv": "A2"
+    },
+    {
+     "ko": "매주",
+     "fr": "Chaque semaine",
+     "c": "21",
+     "ic": "📅",
      "lv": "A1"
     }
    ]
@@ -3273,6 +3453,13 @@
      "c": "20",
      "ic": "🍜",
      "lv": "A2"
+    },
+    {
+     "ko": "대통령 선거",
+     "fr": "Élection présidentielle",
+     "c": "21",
+     "ic": "🗳️",
+     "lv": "B1"
     }
    ]
   },
@@ -3417,7 +3604,7 @@
     {
      "ko": "지하철",
      "fr": "Métro",
-     "c": "18",
+     "c": "18·21",
      "ic": "🚇",
      "lv": "A1"
     },
@@ -3819,6 +4006,27 @@
      "c": "20",
      "ic": "⏪",
      "lv": "A2"
+    },
+    {
+     "ko": "예상하다",
+     "fr": "S'attendre à, prévoir",
+     "c": "21",
+     "ic": "🔮",
+     "lv": "B1"
+    },
+    {
+     "ko": "쉬워지다",
+     "fr": "Devenir plus facile",
+     "c": "21",
+     "ic": "📉",
+     "lv": "B1"
+    },
+    {
+     "ko": "비슷하다 / 비슷해요",
+     "fr": "Être similaire / c'est similaire",
+     "c": "21",
+     "ic": "🟰",
+     "lv": "A2"
     }
    ]
   }
@@ -4219,6 +4427,15 @@
      "c": "19",
      "ic": "🔀",
      "lv": "B1"
+    },
+    {
+     "form": "-ㄹ/을 것 같다 → -ㄹ 거예요 (supposition)",
+     "sens": "Ça va être… (prévision)",
+     "ex": "쉽지 않을 거예요",
+     "tr": "Ça ne va pas être facile",
+     "c": "21",
+     "ic": "🔮",
+     "lv": "A2"
     }
    ]
   },
@@ -4361,7 +4578,7 @@
      "sens": "Devenir (changement)",
      "ex": "쉬워져요",
      "tr": "Ça devient facile",
-     "c": "12",
+     "c": "12·21",
      "ic": "🦋",
      "lv": "B1"
     },
@@ -4406,7 +4623,7 @@
      "sens": "Ne pas savoir si / quand…",
      "ex": "언제 쉴 수 있을지 몰라요",
      "tr": "Je ne sais pas quand je pourrai me reposer",
-     "c": "18·20",
+     "c": "18·20·21",
      "ic": "❓",
      "lv": "B1"
     },
@@ -4623,7 +4840,7 @@
      "sens": "Mieux que",
      "ex": "전보다 훨씬 나아요",
      "tr": "C'est bien mieux qu'avant",
-     "c": "9",
+     "c": "9·21",
      "ic": "📈",
      "lv": "B1"
     },
@@ -4653,6 +4870,24 @@
      "c": "19",
      "ic": "🏷️",
      "lv": "A1"
+    },
+    {
+     "form": "N 빼고",
+     "sens": "Sauf N, à part N",
+     "ex": "한 개 빼고 모든 문을 닫았어요",
+     "tr": "On a fermé toutes les portes sauf une",
+     "c": "21",
+     "ic": "✂️",
+     "lv": "B1"
+    },
+    {
+     "form": "-ㄴ/은 것처럼",
+     "sens": "Comme (j'ai fait / dit)",
+     "ex": "인영씨한테 말한 것처럼",
+     "tr": "Comme je l'ai dit à In-young",
+     "c": "21",
+     "ic": "🪞",
+     "lv": "B1"
     }
    ]
   }
