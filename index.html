@@ -1132,7 +1132,7 @@ let FB=null,USER=null,syncT=null,lastRemote='',lastSync=LS.get('lastsync',0);
 const ONLINE_SYNC=location.protocol==='https:'&&!/claude/.test(location.hostname);
 function stateObj(){return {srs:SRS,fav:FAV,own:OWN,log:LOG,plog:PLOG,cfg:CFG,av:AV,avt:AVT,cando:CANDO,dlg:DLG,ev:EV,reel:RL,v:1}}
 function mergeIn(r){if(!r)return false;let ch=false;
- for(const k in (r.srs||{})){const a=SRS[k],b=r.srs[k];if(!a||(b.t||0)>(a.t||0)||(!b.t&&!a.t&&b.reps>a.reps)){SRS[k]=b;ch=true}}
+ for(const k in (r.srs||{})){const a=SRS[k],b=r.srs[k];const ba=(a&&a.box)||0,bb=(b&&b.box)||0;if(!a||bb>ba||(bb===ba&&((b.t||0)>(a.t||0)||(!b.t&&!a.t&&(b.reps||0)>(a.reps||0))))){SRS[k]=b;ch=true}}
  for(const k in (r.fav||{})){if(Math.abs(r.fav[k])>Math.abs(FAV[k]||0)){FAV[k]=r.fav[k];ch=true}}
  const om=new Map(OWN.map(o=>[o.ko,o]));for(const o of (r.own||[])){const m=om.get(o.ko);if(!m||(o.t||o.added||0)>(m.t||m.added||0)){om.set(o.ko,o);ch=true}}OWN=[...om.values()];
  for(const d in (r.plog||{})){const a=PLOG[d]||{r:0,ok:0,n:0},b=r.plog[d];const m={r:Math.max(a.r,b.r||0),ok:Math.max(a.ok,b.ok||0),n:Math.max(a.n||0,b.n||0)};if(JSON.stringify(m)!==JSON.stringify(PLOG[d])){PLOG[d]=m;ch=true}}LS.set('plog',PLOG);
