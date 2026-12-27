@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20",
- "lastCourse": 21,
+ "updated": "2026-12-27",
+ "lastCourse": 22,
  "canvasUrl": "https://preply.com/fr/canvas/10874778/8404649?canvas_source=learner_home_lesson_materials",
  "cours": [
   {
@@ -107,6 +107,11 @@
    "n": 21,
    "date": "19/12",
    "topic": "Projets, fin du spectacle le 28/12, équipe technique, repos à partir de mai"
+  },
+  {
+   "n": 22,
+   "date": "27/12",
+   "topic": "Vacances et voyage, décalage horaire, Broadway, fin d'année"
   }
  ],
  "sections": [
@@ -722,6 +727,13 @@
      "c": "21",
      "ic": "📸",
      "lv": "B1"
+    },
+    {
+     "ko": "너무 길어요",
+     "fr": "C'est trop long",
+     "c": "22",
+     "ic": "📏",
+     "lv": "A1"
     }
    ]
   },
@@ -866,7 +878,7 @@
     {
      "ko": "놀랐어요",
      "fr": "J'ai été surpris(e) (놀라다)",
-     "c": "5·11·18·19",
+     "c": "5·11·18·19·22",
      "ic": "😯",
      "lv": "A2"
     },
@@ -1100,6 +1112,41 @@
      "c": "21",
      "ic": "💪",
      "lv": "A1"
+    },
+    {
+     "ko": "집이 최고예요",
+     "fr": "Rien ne vaut la maison",
+     "c": "22",
+     "ic": "🏠",
+     "lv": "A2"
+    },
+    {
+     "ko": "친절한 사람들이에요",
+     "fr": "Ce sont des gens gentils",
+     "c": "22",
+     "ic": "😊",
+     "lv": "A2"
+    },
+    {
+     "ko": "아이 같아요",
+     "fr": "On dirait des enfants",
+     "c": "22",
+     "ic": "🧒",
+     "lv": "A2"
+    },
+    {
+     "ko": "감사한 일이에요",
+     "fr": "C'est une chance, j'en suis reconnaissant·e",
+     "c": "22",
+     "ic": "🙏",
+     "lv": "B1"
+    },
+    {
+     "ko": "놀라웠어요",
+     "fr": "C'était étonnant",
+     "c": "22",
+     "ic": "🤩",
+     "lv": "A2"
     }
    ]
   },
@@ -1422,6 +1469,48 @@
      "c": "21",
      "ic": "🎨",
      "lv": "B1"
+    },
+    {
+     "ko": "라이브 방송",
+     "fr": "Retransmission en direct",
+     "c": "22",
+     "ic": "📡",
+     "lv": "B1"
+    },
+    {
+     "ko": "리허설하는 날 저녁",
+     "fr": "Le soir du jour de la répétition",
+     "c": "22",
+     "ic": "🌆",
+     "lv": "B1"
+    },
+    {
+     "ko": "브로드웨이에서 공연 몇 개 봤어요",
+     "fr": "J'ai vu quelques spectacles à Broadway",
+     "c": "22",
+     "ic": "🎟️",
+     "lv": "A2"
+    },
+    {
+     "ko": "이 공연은 절대 프랑스에 안 올 거라고 생각했어요",
+     "fr": "Je pensais que ce spectacle ne viendrait jamais en France",
+     "c": "22",
+     "ic": "🇫🇷",
+     "lv": "B2"
+    },
+    {
+     "ko": "그 공연 보고 싶었어요",
+     "fr": "Je voulais voir ce spectacle",
+     "c": "22",
+     "ic": "👀",
+     "lv": "A2"
+    },
+    {
+     "ko": "볼 수 없었어요",
+     "fr": "Je n'ai pas pu le voir",
+     "c": "22",
+     "ic": "🚫",
+     "lv": "A2"
     }
    ]
   },
@@ -2190,6 +2279,27 @@
      "c": "21",
      "ic": "🔧",
      "lv": "A2"
+    },
+    {
+     "ko": "힘든 공연을 할 거예요",
+     "fr": "Je vais faire un spectacle difficile",
+     "c": "22",
+     "ic": "🎭",
+     "lv": "A2"
+    },
+    {
+     "ko": "도와주려고 거기 있었어요",
+     "fr": "J'étais là pour aider",
+     "c": "22",
+     "ic": "🙋",
+     "lv": "B1"
+    },
+    {
+     "ko": "봐야 해요 / 찾아야 해요",
+     "fr": "Je dois regarder / je dois chercher",
+     "c": "22",
+     "ic": "🔍",
+     "lv": "A2"
     }
    ]
   },
@@ -2424,7 +2534,7 @@
     {
      "ko": "일 거의 안 해요",
      "fr": "Je ne travaille presque pas",
-     "c": "19",
+     "c": "19·22",
      "ic": "😌",
      "lv": "A2"
     },
@@ -2560,6 +2670,41 @@
      "c": "21",
      "ic": "🇰🇷",
      "lv": "A2"
+    },
+    {
+     "ko": "쉴 수 있을 거예요",
+     "fr": "Je vais pouvoir me reposer",
+     "c": "22",
+     "ic": "🛋️",
+     "lv": "A2"
+    },
+    {
+     "ko": "원래는 대학원을 시작해야 했어요",
+     "fr": "Normalement, je devais commencer un master",
+     "c": "22",
+     "ic": "🎓",
+     "lv": "B1"
+    },
+    {
+     "ko": "요즘 공부할 시간이 조금 있어요",
+     "fr": "Ces temps-ci, j'ai un peu de temps pour étudier",
+     "c": "22",
+     "ic": "📚",
+     "lv": "A2"
+    },
+    {
+     "ko": "지금은 집에서 연습할 거예요",
+     "fr": "Pour l'instant, je vais travailler à la maison",
+     "c": "22",
+     "ic": "🎤",
+     "lv": "A2"
+    },
+    {
+     "ko": "뉴욕에서 한 시간 반 거리에 살아요",
+     "fr": "J'habite à une heure et demie de New York",
+     "c": "22",
+     "ic": "🗽",
+     "lv": "B1"
     }
    ]
   },
@@ -2571,7 +2716,7 @@
     {
      "ko": "오늘 / 내일 / 모레",
      "fr": "Aujourd'hui / demain / après-demain",
-     "c": "12",
+     "c": "12·22",
      "ic": "📅",
      "lv": "A1"
     },
@@ -2711,7 +2856,7 @@
     {
      "ko": "원래는",
      "fr": "Normalement, à l'origine",
-     "c": "6",
+     "c": "6·22",
      "ic": "📏",
      "lv": "A1"
     },
@@ -2945,6 +3090,48 @@
      "c": "21",
      "ic": "📅",
      "lv": "A1"
+    },
+    {
+     "ko": "휴가",
+     "fr": "Vacances, congés",
+     "c": "22",
+     "ic": "🏖️",
+     "lv": "A2"
+    },
+    {
+     "ko": "십이월 삼십일일부터 일월 사일까지 일 안 할 거예요",
+     "fr": "Je ne travaillerai pas du 31 décembre au 4 janvier",
+     "c": "22",
+     "ic": "📆",
+     "lv": "A2"
+    },
+    {
+     "ko": "날 / 그 다음 날",
+     "fr": "Jour, journée / le lendemain",
+     "c": "22",
+     "ic": "📅",
+     "lv": "A2"
+    },
+    {
+     "ko": "새벽 두 시",
+     "fr": "Deux heures du matin",
+     "c": "22",
+     "ic": "🌃",
+     "lv": "A2"
+    },
+    {
+     "ko": "백 시간 / 삼백 시간",
+     "fr": "Cent heures / trois cents heures",
+     "c": "22",
+     "ic": "💯",
+     "lv": "A2"
+    },
+    {
+     "ko": "이 년 후 / 십삼 년 전에",
+     "fr": "Deux ans après / il y a treize ans",
+     "c": "22",
+     "ic": "⌛",
+     "lv": "A2"
     }
    ]
   },
@@ -3085,6 +3272,27 @@
      "c": "18",
      "ic": "🌥️",
      "lv": "B1"
+    },
+    {
+     "ko": "햇볕이 잘 들어요",
+     "fr": "C'est bien ensoleillé",
+     "c": "22",
+     "ic": "☀️",
+     "lv": "B1"
+    },
+    {
+     "ko": "남프랑스에는 햇볕이 잘 들어요",
+     "fr": "Dans le sud de la France, il y a beaucoup de soleil",
+     "c": "22",
+     "ic": "🌞",
+     "lv": "B1"
+    },
+    {
+     "ko": "너무 추웠어요",
+     "fr": "Il faisait vraiment froid",
+     "c": "22",
+     "ic": "🥶",
+     "lv": "A2"
     }
    ]
   },
@@ -3194,7 +3402,7 @@
     {
      "ko": "남편 / 남자친구 / 여자친구",
      "fr": "Mari / petit ami / petite amie",
-     "c": "7·16",
+     "c": "7·16·22",
      "ic": "💞",
      "lv": "A2"
     },
@@ -3460,6 +3668,34 @@
      "c": "21",
      "ic": "🗳️",
      "lv": "B1"
+    },
+    {
+     "ko": "가족들이 왔어요",
+     "fr": "La famille est venue",
+     "c": "22",
+     "ic": "👨‍👩‍👧",
+     "lv": "A2"
+    },
+    {
+     "ko": "너무 많이 먹었어요",
+     "fr": "J'ai trop mangé",
+     "c": "22",
+     "ic": "🍽️",
+     "lv": "A2"
+    },
+    {
+     "ko": "친구 만나러 갔어요",
+     "fr": "Elle est allée voir une amie",
+     "c": "22",
+     "ic": "👭",
+     "lv": "A2"
+    },
+    {
+     "ko": "유튜브 봤어요",
+     "fr": "J'ai regardé YouTube",
+     "c": "22",
+     "ic": "📺",
+     "lv": "A1"
     }
    ]
   },
@@ -3534,7 +3770,7 @@
     {
      "ko": "렌트카 / 짐",
      "fr": "Voiture de location / bagages",
-     "c": "7",
+     "c": "7·22",
      "ic": "🚗",
      "lv": "A2"
     },
@@ -3621,6 +3857,48 @@
      "c": "20",
      "ic": "⛰️",
      "lv": "A1"
+    },
+    {
+     "ko": "얼마나 걸렸어요?",
+     "fr": "Combien de temps ça a pris ?",
+     "c": "22",
+     "ic": "⏱️",
+     "lv": "A2"
+    },
+    {
+     "ko": "첫 번째 비행은 열두 시간 걸렸고, 두 번째 비행은 세 시간 걸렸어요",
+     "fr": "Le premier vol a duré douze heures, et le second trois heures",
+     "c": "22",
+     "ic": "✈️",
+     "lv": "A2"
+    },
+    {
+     "ko": "크리스마스 날 발레 하고, 짐 싸고, 비행기 탔어요",
+     "fr": "Le jour de Noël, j'ai fait le ballet, fait mes valises et pris l'avion",
+     "c": "22",
+     "ic": "🧳",
+     "lv": "B1"
+    },
+    {
+     "ko": "시차 / 시차 때문에",
+     "fr": "Décalage horaire / à cause du décalage",
+     "c": "22",
+     "ic": "🕐",
+     "lv": "B1"
+    },
+    {
+     "ko": "몇 시에 도착했어요?",
+     "fr": "À quelle heure es-tu arrivé·e ?",
+     "c": "22",
+     "ic": "🛬",
+     "lv": "A1"
+    },
+    {
+     "ko": "한국에서 출발해서 미네소타에 도착했어요",
+     "fr": "Je suis parti·e de Corée et arrivé·e au Minnesota",
+     "c": "22",
+     "ic": "🗺️",
+     "lv": "B1"
     }
    ]
   },
@@ -4027,6 +4305,13 @@
      "c": "21",
      "ic": "🟰",
      "lv": "A2"
+    },
+    {
+     "ko": "거의",
+     "fr": "Presque",
+     "c": "22",
+     "ic": "≈",
+     "lv": "A2"
     }
    ]
   }
@@ -4249,7 +4534,7 @@
      "sens": "Devoir",
      "ex": "쉬어야 해요",
      "tr": "Je dois me reposer",
-     "c": "6",
+     "c": "6·22",
      "ic": "❗",
      "lv": "A2"
     },
@@ -4370,7 +4655,7 @@
      "sens": "Je pense que (futur)",
      "ex": "데모가 있을 거라고 생각해요",
      "tr": "Je pense qu'il y aura des manifs",
-     "c": "17",
+     "c": "17·22",
      "ic": "💭",
      "lv": "B1"
     },
@@ -4447,7 +4732,7 @@
      "sens": "Parce que / et alors",
      "ex": "일하게 돼서 좋아요",
      "tr": "Je suis content de pouvoir travailler",
-     "c": "2·3",
+     "c": "2·3·22",
      "ic": "➡️",
      "lv": "A2"
     },
@@ -4483,7 +4768,7 @@
      "sens": "Et (enchaîne deux actions)",
      "ex": "트럭이 없었고 두 시간을 낭비했어요",
      "tr": "Pas de camion, et 2 h perdues",
-     "c": "9·16",
+     "c": "9·16·22",
      "ic": "➕",
      "lv": "A1"
     },
@@ -4519,7 +4804,7 @@
      "sens": "Dans le but de",
      "ex": "공부하려고 노력해요",
      "tr": "Je fais des efforts pour étudier",
-     "c": "8",
+     "c": "8·22",
      "ic": "🎯",
      "lv": "A2"
     },
@@ -4548,6 +4833,15 @@
      "tr": "Quand j'étais étudiant",
      "c": "2·4",
      "ic": "⏰",
+     "lv": "A2"
+    },
+    {
+     "form": "N 때문에",
+     "sens": "À cause de N",
+     "ex": "시차 때문에 피곤해요",
+     "tr": "Je suis fatigué à cause du décalage horaire",
+     "c": "22",
+     "ic": "⚠️",
      "lv": "A2"
     }
    ]
@@ -4644,6 +4938,15 @@
      "c": "20",
      "ic": "🙏",
      "lv": "A2"
+    },
+    {
+     "form": "-(으)ㄹ 수 있을 거예요",
+     "sens": "Je vais pouvoir…",
+     "ex": "쉴 수 있을 거예요",
+     "tr": "Je vais pouvoir me reposer",
+     "c": "22",
+     "ic": "🔓",
+     "lv": "A2"
     }
    ]
   },
@@ -4732,7 +5035,7 @@
      "sens": "À partir de",
      "ex": "일요일부터",
      "tr": "À partir de dimanche",
-     "c": "7·13",
+     "c": "7·13·22",
      "ic": "🏁",
      "lv": "A1"
     },
