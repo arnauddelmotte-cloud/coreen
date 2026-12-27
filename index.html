@@ -407,6 +407,7 @@ details.cd input{width:22px;height:22px;flex:none;margin-top:1px}
  <div class="panel">
   <p class="sub" style="margin-top:0">Connecte-toi avec ton compte Google sur chaque appareil (tablette, téléphone…) : progression, favoris, mots ajoutés et photos se synchronisent automatiquement dès qu'il y a du réseau.</p>
   <div class="set"><span id="syncstate">Non connecté<small>Les données restent sur cet appareil</small></span><span><button class="btn pri sm" id="sgin">Se connecter avec Google</button> <button class="btn sm" id="sgout" style="display:none">Se déconnecter</button></span></div>
+  <div class="set" id="shrow" style="display:none"><span>Lien de suivi pour In-young<small>Elle voit ta progression en direct, sans pouvoir rien modifier</small></span><span><button class="btn sm" id="shbtn">🔗 Partager le lien</button></span></div>
  </div>
  <h2>Pastilles</h2>
  <div class="panel">
@@ -1150,8 +1151,8 @@ function mergeIn(r){if(!r)return false;let ch=false;
  return ch}
 function renderSync(msg){const st=$('#syncstate');if(!st)return;
  if(!ONLINE_SYNC){st.innerHTML='Synchronisation indisponible ici<small>Utilise l\u2019appli installée (github.io)</small>';$('#sgin').style.display='none';return}
- if(USER){st.innerHTML=`Connecté : ${esc(USER.email||USER.displayName||'')}<small>${msg||('Dernière synchro : '+(lastSync?new Date(lastSync).toLocaleString('fr-FR',{dateStyle:'short',timeStyle:'short'}):'—'))}</small>`;$('#sgin').style.display='none';$('#sgout').style.display=''}
- else{st.innerHTML=`Non connecté<small>${msg||'Les données restent sur cet appareil'}</small>`;$('#sgin').style.display='';$('#sgout').style.display='none'}
+ if(USER){st.innerHTML=`Connecté : ${esc(USER.email||USER.displayName||'')}<small>${msg||('Dernière synchro : '+(lastSync?new Date(lastSync).toLocaleString('fr-FR',{dateStyle:'short',timeStyle:'short'}):'—'))}</small>`;$('#sgin').style.display='none';$('#sgout').style.display='';$('#shrow').style.display=''}
+ else{st.innerHTML=`Non connecté<small>${msg||'Les données restent sur cet appareil'}</small>`;$('#sgin').style.display='';$('#sgout').style.display='none';$('#shrow').style.display='none'}
  const p=$('#netpill');if(p&&USER&&navigator.onLine)p.textContent='En ligne · synchronisé'}
 async function fbInit(){if(FB)return FB;const b='https://www.gstatic.com/firebasejs/10.12.2/';
  const [app,auth,fs]=await Promise.all([import(b+'firebase-app.js'),import(b+'firebase-auth.js'),import(b+'firebase-firestore.js')]);
@@ -1164,10 +1165,28 @@ function listen(){if(unsub)unsub();const {fs,db}=FB,ref=fs.doc(db,'users',USER.u
  unsub=fs.onSnapshot(ref,snap=>{const r=snap.exists()?snap.data():null;lastRemote=r?JSON.stringify(r):'';
   if(r&&mergeIn(r)){build();renderAv&&renderAv()}
   if(!snap.metadata.hasPendingWrites&&!snap.metadata.fromCache){lastSync=Date.now();LS.set('lastsync',lastSync)}
-  renderSync();syncSoon(300)},e=>renderSync('Erreur de synchronisation : '+e.code))}
+  renderSync();syncSoon(300);setTimeout(pushShare,2000)},e=>renderSync('Erreur de synchronisation : '+e.code))}
 function syncSoon(ms=1500){if(!USER||!FB)return;clearTimeout(syncT);syncT=setTimeout(pushNow,ms)}
+
+/* ---------- suivi In-young ---------- */
+let SID=null,lastShare='';
+async function shareId(){if(SID)return SID;const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(USER.uid+'|danojang-suivi'));SID=[...new Uint8Array(b)].slice(0,12).map(x=>x.toString(16).padStart(2,'0')).join('');return SID}
+const shareUrl=id=>location.origin+location.pathname.replace(/[^/]*$/,'')+'suivi.html?id='+id;
+function shareSum(){const T=today(),S=lvStats(),E=estLevel(),k3=id=>((st(id)||{}).box||0)>=3;
+ const levels=S.map(x=>{const e=ecScore(x.L);return {L:x.L,n:x.n,k:x.k,ec:Math.round(e.s*100),ecn:e.n}});
+ const cando=LVS.map(L=>({L,o:((EC&&EC.cando&&EC.cando[L])||[]).map(c=>({t:c.t,d:candoState(L,c).days}))}));
+ const themes=PG?PG.themes.map(t=>({lv:t.lv,ti:t.title,ic:t.icon,n:t.items.length,k:PITEMS.filter(i=>i.tid===t.id&&k3(i.id)).length})):[];
+ const cours=D&&D.cours?D.cours.map(c=>{const its=ITEMS.filter(i=>coursOf(i.c).includes(c.n));return {n:c.n,d:c.date,to:c.topic,n2:its.length,k:its.filter(i=>k3(i.id)).length}}):[];
+ const days=[];for(let d=T-29;d<=T;d++)days.push(((LOG[d]||{}).r||0)+((PLOG[d]||{}).r||0));
+ const lt=lastTest();
+ return {v:1,t:Date.now(),lv:E.txt,lvv:lvTxt(E.v),lve:lvTxt(E.e),levels,cando,themes,cours,days,streak:streak(),mots:ITEMS.filter(i=>k3(i.id)).length,motsN:ITEMS.length,test:lt?{lv:lt.lv,t:lt.t}:null}}
+async function pushShare(){if(!USER||!FB)return;try{const j=JSON.stringify(shareSum());const sig=j.replace(/"t":\d+,/,'');if(sig===lastShare)return;const id=await shareId();
+ await FB.fs.setDoc(FB.fs.doc(FB.db,'share',id),{uid:USER.uid,j,t:Date.now()});lastShare=sig}catch(e){console.log('suivi',e.code||e)}}
+$('#shbtn').onclick=async()=>{if(!USER)return;const u=shareUrl(await shareId());await pushShare();
+ try{if(navigator.share){await navigator.share({title:'Suivi coréen d\u2019Arnaud',text:'Mon suivi de coréen :',url:u});return}}catch(e){}
+ try{await navigator.clipboard.writeText(u);toast('Lien copié : '+u)}catch(e){prompt('Lien de suivi',u)}};
 async function pushNow(){if(!USER||!FB)return;const st=stateObj(),js=JSON.stringify(st);if(js===lastRemote)return;
- try{await FB.fs.setDoc(FB.fs.doc(FB.db,'users',USER.uid),st);lastRemote=js}catch(e){renderSync('Envoi en attente : '+(e.code||'hors connexion'))}}
+ try{await FB.fs.setDoc(FB.fs.doc(FB.db,'users',USER.uid),st);lastRemote=js;pushShare()}catch(e){renderSync('Envoi en attente : '+(e.code||'hors connexion'))}}
 $('#sgin').onclick=async()=>{try{await fbInit();const p=new FB.auth.GoogleAuthProvider();p.setCustomParameters({prompt:'select_account'});
  try{await FB.auth.signInWithPopup(FB.au,p)}catch(e){if(/popup/.test(e.code||''))await FB.auth.signInWithRedirect(FB.au,p);else throw e}
  toast('Connecté : la synchronisation est active')}catch(e){toast('Connexion impossible ('+(e.code||e.message||'erreur')+')')}};

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#6f9f92">
+<meta name="robots" content="noindex">
+<title>Suivi de coréen · Arnaud</title>
+<link rel="icon" href="icon-192.png">
+<style>
+:root{--c:#6f9f92;--cd:#4f7f73;--cl:#e4efeb;--p:#e7a3a0;--pl:#f8e5e3;--ink:#2d3a37;--mut:#7a8784;--bg:#f7f5f0;--card:#fff;--line:#e6e2da}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:20px 16px 48px}
+header{display:flex;gap:14px;align-items:center;margin-bottom:6px}
+header img{width:52px;height:52px;border-radius:14px}
+h1{font-size:22px;margin:0}
+h1 small{display:block;font-size:14px;font-weight:400;color:var(--mut)}
+.upd{color:var(--mut);font-size:13px;margin:4px 0 18px}
+h2{font-size:17px;margin:28px 0 10px}
+h2 span{color:var(--mut);font-weight:400;font-size:14px;margin-left:6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+.kpi b{display:block;font-size:26px;color:var(--cd)}
+.kpi span{color:var(--mut);font-size:13px}
+.lv{display:grid;grid-template-columns:48px 1fr 70px;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.lv:last-child{border:0}
+.tag{display:inline-block;font-weight:700;color:#fff;background:var(--c);border-radius:8px;padding:3px 8px;text-align:center}
+.bar{height:10px;background:var(--cl);border-radius:6px;overflow:hidden;position:relative}
+.bar i{display:block;height:100%;background:var(--c);border-radius:6px}
+.bar.goal::after{content:"";position:absolute;left:60%;top:-3px;bottom:-3px;border-left:2px dashed var(--p)}
+.lv small,.muted{color:var(--mut);font-size:13px}
+.pct{text-align:right;font-weight:600}
+.cd{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid var(--line)}
+.cd:last-child{border:0}
+.dots{white-space:nowrap}
+.dots i{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--line);margin-left:4px}
+.dots i.on{background:var(--c)}
+.dots.ok i{background:var(--cd)}
+.cdl{margin-bottom:12px}
+.cdl h3{font-size:15px;margin:0 0 4px}
+.act{display:flex;align-items:flex-end;gap:3px;height:80px}
+.act i{flex:1;background:var(--c);border-radius:3px 3px 0 0;min-height:2px;opacity:.9}
+.act i.z{background:var(--line)}
+.actl{display:flex;justify-content:space-between;color:var(--mut);font-size:12px;margin-top:4px}
+.row{display:grid;grid-template-columns:28px 1fr 120px 48px;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border:0}
+.row .ic{font-size:18px;text-align:center}
+.row .n{text-align:right;color:var(--mut);font-size:13px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.tabs button{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:5px 12px;font:inherit;cursor:pointer}
+.tabs button.on{background:var(--c);color:#fff;border-color:var(--c)}
+.err{padding:40px 16px;text-align:center;color:var(--mut)}
+.leg{color:var(--mut);font-size:12px;margin-top:8px}
+@media (max-width:520px){.row{grid-template-columns:24px 1fr 70px 40px}}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"><p class="err">Chargement…</p></div>
+<script>
+const KEY='AIzaSyCJPTHJ6JOwx2JD_NAMl_CyJbq9jG8x5Qs',PROJ='danojang-coreen';
+const id=new URLSearchParams(location.search).get('id')||'';
+const app=document.getElementById('app');
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pc=(k,n)=>n?Math.round(k/n*100):0;
+const LKO={A1:'초급 1',A2:'초급 2',B1:'중급 1',B2:'중급 2',C1:'고급'};
+let S=null,TL='A1';
+async function load(){
+ if(!/^[0-9a-f]{24}$/.test(id)){app.innerHTML='<p class="err">Lien de suivi incomplet.</p>';return}
+ try{const r=await fetch(`https://firestore.googleapis.com/v1/projects/${PROJ}/databases/(default)/documents/share/${id}?key=${KEY}`,{cache:'no-store'});
+  if(!r.ok)throw r.status;const d=await r.json();S=JSON.parse(d.fields.j.stringValue);
+  const lv=S.levels.find(x=>x.n&&x.k<x.n);TL=lv?lv.L:'A1';render()}
+ catch(e){app.innerHTML='<p class="err">Le suivi n’est pas encore disponible (code '+esc(e)+').<br>Arnaud doit ouvrir son appli une fois connecté.</p>'}}
+function render(){
+ const upd=new Date(S.t).toLocaleString('fr-FR',{dateStyle:'long',timeStyle:'short'});
+ const nb=S.days.reduce((a,b)=>a+b,0),act=S.days.filter(x=>x>0).length,mx=Math.max(1,...S.days);
+ const cdOk=S.cando.reduce((a,c)=>a+c.o.filter(o=>o.d>=3).length,0),cdN=S.cando.reduce((a,c)=>a+c.o.length,0);
+ const lastC=S.cours[S.cours.length-1];
+ app.innerHTML=`
+<header><img src="icon-192.png" alt=""><h1>단어장 · Suivi d’Arnaud<small>Coréen avec In-young 선생님 · 학습 현황</small></h1></header>
+<p class="upd">Mis à jour le ${esc(upd)}</p>
+<div class="hero">
+ <div class="kpi"><b>${esc(S.lv)}</b><span>Niveau estimé · 예상 레벨</span></div>
+ <div class="kpi"><b>${S.streak} j</b><span>Jours d’affilée · 연속 학습</span></div>
+ <div class="kpi"><b>${act}/30</b><span>Jours de travail ce mois · ${nb} révisions</span></div>
+ <div class="kpi"><b>${S.mots}</b><span>Mots des cours bien mémorisés / ${S.motsN}</span></div>
+ <div class="kpi"><b>${cdOk}/${cdN}</b><span>Objectifs « je peux » validés</span></div>
+</div>
+
+<h2>Niveaux <span>레벨별 진도</span></h2>
+<div class="card">${S.levels.map(x=>`<div class="lv"><span class="tag">${x.L}</span>
+ <div><div class="bar goal"><i style="width:${pc(x.k,x.n)}%"></i></div><small>Vocabulaire : ${x.k} / ${x.n} entrées mémorisées · Écoute : ${x.ecn>=8?x.ec+' %':'pas encore assez d’exercices'} </small></div>
+ <span class="pct">${pc(x.k,x.n)} %</span></div>`).join('')}
+ <p class="leg">Un niveau est atteint avec 60 % du vocabulaire mémorisé (trait rose) et au moins 70 % de réussite en écoute. Vocabulaire : ${esc(S.lvv)} · Écoute : ${esc(S.lve)}${S.test?` · Dernier test de niveau : ${esc(S.test.lv)} (${new Date(S.test.t).toLocaleDateString('fr-FR')})`:''}</p></div>
+
+<h2>Activité sur 30 jours <span>최근 30일</span></h2>
+<div class="card"><div class="act">${S.days.map(v=>`<i class="${v?'':'z'}" style="height:${v?Math.max(6,v/mx*100):3}%" title="${v} révisions"></i>`).join('')}</div>
+ <div class="actl"><span>il y a 30 jours</span><span>aujourd’hui</span></div></div>
+
+<h2>Objectifs « je peux » <span>할 수 있어요</span></h2>
+<div class="card">${S.cando.filter(c=>c.o.length).map(c=>`<div class="cdl"><h3>${c.L} · ${LKO[c.L]||''}</h3>${c.o.map(o=>`<div class="cd"><span>${esc(o.t)}</span><span class="dots${o.d>=3?' ok':''}">${[0,1,2].map(i=>`<i class="${i<o.d?'on':''}"></i>`).join('')}</span></div>`).join('')}</div>`).join('')}
+ <p class="leg">Chaque pastille = un jour où l’exercice correspondant a été réussi (≥ 80 %). 3 pastilles = objectif validé.</p></div>
+
+<h2>Vos cours <span>수업 노트</span></h2>
+<div class="card">${S.cours.slice().reverse().map(c=>`<div class="row"><span class="ic">📝</span><span><b>Cours ${c.n}</b> · ${esc(c.d)}<br><small class="muted">${esc(c.to)}</small></span><div class="bar"><i style="width:${pc(c.k,c.n2)}%"></i></div><span class="n">${c.k}/${c.n2}</span></div>`).join('')}
+ <p class="leg">Nombre d’expressions de chaque cours qu’Arnaud a bien mémorisées dans l’appli.</p></div>
+
+<h2>Programme complémentaire <span>추가 학습</span></h2>
+<div class="card"><div class="tabs">${['A1','A2','B1','B2','C1'].filter(L=>S.themes.some(t=>t.lv===L)).map(L=>`<button data-l="${L}" class="${L===TL?'on':''}">${L}</button>`).join('')}</div>
+ ${S.themes.filter(t=>t.lv===TL).map(t=>`<div class="row"><span class="ic">${esc(t.ic)}</span><span>${esc(t.ti)}</span><div class="bar"><i style="width:${pc(t.k,t.n)}%"></i></div><span class="n">${t.k}/${t.n}</span></div>`).join('')}</div>
+<p class="leg" style="text-align:center;margin-top:24px">Page en lecture seule, générée par l’appli de révision d’Arnaud.</p>`;
+ app.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{TL=b.dataset.l;render()});
+}
+load();
+</script>
+</body>
+</html>
