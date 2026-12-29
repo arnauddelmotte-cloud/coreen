@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27",
- "lastCourse": 22,
+ "updated": "2026-12-29",
+ "lastCourse": 23,
  "canvasUrl": "https://preply.com/fr/canvas/10874778/8404649?canvas_source=learner_home_lesson_materials",
  "cours": [
   {
@@ -112,6 +112,11 @@
    "n": 22,
    "date": "27/12",
    "topic": "Vacances et voyage, décalage horaire, Broadway, fin d'année"
+  },
+  {
+   "n": 23,
+   "date": "29/12",
+   "topic": "Mon appli de coréen, e-mails et accès, Le Petit Prince, 17 représentations"
   }
  ],
  "sections": [
@@ -328,6 +333,20 @@
      "fr": "Être invité / j'ai été invité",
      "ic": "💌",
      "lv": "A2"
+    },
+    {
+     "ko": "고생했어요",
+     "fr": "Bon travail, merci pour tes efforts",
+     "c": "23",
+     "ic": "🙌",
+     "lv": "A2"
+    },
+    {
+     "ko": "토요일에 만나요",
+     "fr": "À samedi",
+     "c": "23",
+     "ic": "👋",
+     "lv": "A1"
     }
    ]
   },
@@ -734,6 +753,27 @@
      "c": "22",
      "ic": "📏",
      "lv": "A1"
+    },
+    {
+     "ko": "더 쉬울 거라고 생각해요",
+     "fr": "Je pense que ce serait plus facile",
+     "c": "23",
+     "ic": "🤔",
+     "lv": "B1"
+    },
+    {
+     "ko": "멀리 갈 거예요 / 사라질 거예요",
+     "fr": "Je vais aller loin / je vais disparaître",
+     "c": "23",
+     "ic": "🏃",
+     "lv": "B1"
+    },
+    {
+     "ko": "무리예요",
+     "fr": "C'est trop, c'est excessif",
+     "c": "23",
+     "ic": "🛑",
+     "lv": "B1"
     }
    ]
   },
@@ -766,7 +806,7 @@
     {
      "ko": "자랑스러워요",
      "fr": "Je suis fier de toi",
-     "c": "5·11·17",
+     "c": "5·11·17·23",
      "ic": "🏅",
      "lv": "A2"
     },
@@ -1032,7 +1072,7 @@
     {
      "ko": "매력",
      "fr": "Charme",
-     "c": "19",
+     "c": "19·23",
      "ic": "✨",
      "lv": "B1"
     },
@@ -1146,6 +1186,34 @@
      "fr": "C'était étonnant",
      "c": "22",
      "ic": "🤩",
+     "lv": "A2"
+    },
+    {
+     "ko": "특히 카테고리가 나눠져 있는 게 좋았어요",
+     "fr": "J'ai surtout aimé que ce soit classé par catégories",
+     "c": "23",
+     "ic": "🗂️",
+     "lv": "B1"
+    },
+    {
+     "ko": "머리가 터질 것 같아요",
+     "fr": "J'ai l'impression que ma tête va exploser",
+     "c": "23",
+     "ic": "🤯",
+     "lv": "B1"
+    },
+    {
+     "ko": "너랑 시간 보내는 걸 좋아해요",
+     "fr": "J'aime passer du temps avec toi",
+     "c": "23",
+     "ic": "🫶",
+     "lv": "A2"
+    },
+    {
+     "ko": "매력 있어요 / 매력적이에요 / 아름다워요",
+     "fr": "C'est charmant / c'est beau",
+     "c": "23",
+     "ic": "✨",
      "lv": "A2"
     }
    ]
@@ -1375,7 +1443,7 @@
     {
      "ko": "오페라를 위해(서)",
      "fr": "Pour l'opéra",
-     "c": "18",
+     "c": "18·23",
      "ic": "🎭",
      "lv": "B1"
     },
@@ -1511,6 +1579,62 @@
      "c": "22",
      "ic": "🚫",
      "lv": "A2"
+    },
+    {
+     "ko": "모레 오페라에서 이 공연을 할 거예요",
+     "fr": "Après-demain, on joue ce spectacle à l'opéra",
+     "c": "23",
+     "ic": "🏛️",
+     "lv": "A2"
+    },
+    {
+     "ko": "전자 음악 / 일렉트로닉 음악",
+     "fr": "Musique électronique",
+     "c": "23",
+     "ic": "🎛️",
+     "lv": "A2"
+    },
+    {
+     "ko": "좋은 음악이 나올 때",
+     "fr": "Quand de la bonne musique passe",
+     "c": "23",
+     "ic": "🎶",
+     "lv": "B1"
+    },
+    {
+     "ko": "큰 성공이었어요 / 성공적이었어요",
+     "fr": "C'était un grand succès / ça a été une réussite",
+     "c": "23",
+     "ic": "🏆",
+     "lv": "B1"
+    },
+    {
+     "ko": "어린왕자",
+     "fr": "Le Petit Prince",
+     "c": "23",
+     "ic": "🤴",
+     "lv": "A2"
+    },
+    {
+     "ko": "공연 열일곱 개를 할 거예요",
+     "fr": "On va faire 17 représentations",
+     "c": "23",
+     "ic": "🔢",
+     "lv": "A2"
+    },
+    {
+     "ko": "이번 공연은 세 시간 반이에요",
+     "fr": "Ce spectacle dure trois heures et demie",
+     "c": "23",
+     "ic": "⏳",
+     "lv": "A2"
+    },
+    {
+     "ko": "스트라스부르에서 이미 했어요",
+     "fr": "Ça a déjà été fait à Strasbourg",
+     "c": "23",
+     "ic": "🇫🇷",
+     "lv": "A2"
     }
    ]
   },
@@ -1627,7 +1751,7 @@
     {
      "ko": "제작",
      "fr": "Production (d'un spectacle)",
-     "c": "14",
+     "c": "14·23",
      "ic": "🎬",
      "lv": "B1"
     },
@@ -1894,6 +2018,62 @@
      "fr": "On a fermé toutes les portes sauf une",
      "c": "21",
      "ic": "🚪",
+     "lv": "B1"
+    },
+    {
+     "ko": "웹사이트를 만들었어요",
+     "fr": "J'ai créé un site web",
+     "c": "23",
+     "ic": "💻",
+     "lv": "A2"
+    },
+    {
+     "ko": "제작 예산",
+     "fr": "Budget de production",
+     "c": "23",
+     "ic": "💶",
+     "lv": "B1"
+    },
+    {
+     "ko": "권한 / 액세스",
+     "fr": "Accès, autorisation",
+     "c": "23",
+     "ic": "🔑",
+     "lv": "B1"
+    },
+    {
+     "ko": "도구",
+     "fr": "Outil",
+     "c": "23",
+     "ic": "🧰",
+     "lv": "A2"
+    },
+    {
+     "ko": "사용자",
+     "fr": "Utilisateur",
+     "c": "23",
+     "ic": "👤",
+     "lv": "B1"
+    },
+    {
+     "ko": "안전 문제가 많을 거예요",
+     "fr": "Il y aura sûrement beaucoup de problèmes de sécurité",
+     "c": "23",
+     "ic": "⚠️",
+     "lv": "B1"
+    },
+    {
+     "ko": "기계",
+     "fr": "Machinerie, machine",
+     "c": "23",
+     "ic": "⚙️",
+     "lv": "B1"
+    },
+    {
+     "ko": "부속품 사백 개를 제작해요",
+     "fr": "On fabrique 400 accessoires",
+     "c": "23",
+     "ic": "🔩",
      "lv": "B1"
     }
    ]
@@ -2300,6 +2480,76 @@
      "c": "22",
      "ic": "🔍",
      "lv": "A2"
+    },
+    {
+     "ko": "매일 이메일 여든두 통 받아요",
+     "fr": "Je reçois 82 e-mails par jour",
+     "c": "23",
+     "ic": "📧",
+     "lv": "B1"
+    },
+    {
+     "ko": "권한 주세요",
+     "fr": "Donnez-moi l'accès",
+     "c": "23",
+     "ic": "🔓",
+     "lv": "B1"
+    },
+    {
+     "ko": "정보가 너무 많아요",
+     "fr": "Il y a trop d'informations",
+     "c": "23",
+     "ic": "📚",
+     "lv": "A2"
+    },
+    {
+     "ko": "기준이 너무 많아요",
+     "fr": "Il y a trop de critères",
+     "c": "23",
+     "ic": "📐",
+     "lv": "B1"
+    },
+    {
+     "ko": "이 웹사이트를 만들기 위해 많이 일했어요",
+     "fr": "J'ai beaucoup travaillé pour créer ce site",
+     "c": "23",
+     "ic": "🛠️",
+     "lv": "B1"
+    },
+    {
+     "ko": "다른 기술 감독이 쓰기에는 정보가 너무 많아요",
+     "fr": "Il y a trop d'informations pour qu'un autre directeur technique s'en serve",
+     "c": "23",
+     "ic": "🧑‍🔧",
+     "lv": "B2"
+    },
+    {
+     "ko": "물어볼 거예요",
+     "fr": "Je vais leur demander",
+     "c": "23",
+     "ic": "❓",
+     "lv": "A2"
+    },
+    {
+     "ko": "필요할 거라고 생각해요",
+     "fr": "Je pense que ce sera nécessaire",
+     "c": "23",
+     "ic": "✅",
+     "lv": "B1"
+    },
+    {
+     "ko": "모든 사용자를 생각해야 해요",
+     "fr": "Je dois penser à tous les utilisateurs",
+     "c": "23",
+     "ic": "👥",
+     "lv": "B1"
+    },
+    {
+     "ko": "다음 단계",
+     "fr": "Prochaine étape",
+     "c": "23",
+     "ic": "➡️",
+     "lv": "B1"
     }
    ]
   },
@@ -2705,6 +2955,20 @@
      "c": "22",
      "ic": "🗽",
      "lv": "B1"
+    },
+    {
+     "ko": "몸 상태가 훨씬 좋아졌어요",
+     "fr": "Je me sens beaucoup mieux",
+     "c": "23",
+     "ic": "💪",
+     "lv": "B1"
+    },
+    {
+     "ko": "매일 지하철에서 공부해요",
+     "fr": "J'étudie dans le métro tous les jours",
+     "c": "23",
+     "ic": "🚇",
+     "lv": "A2"
     }
    ]
   },
@@ -2912,7 +3176,7 @@
     {
      "ko": "항상 / 자주 / 종종",
      "fr": "Toujours / fréquemment / souvent",
-     "c": "1",
+     "c": "1·23",
      "ic": "🔁",
      "lv": "A1"
     },
@@ -3132,6 +3396,27 @@
      "c": "22",
      "ic": "⌛",
      "lv": "A2"
+    },
+    {
+     "ko": "미국에 온 후 며칠 동안",
+     "fr": "Pendant quelques jours après mon arrivée aux États-Unis",
+     "c": "23",
+     "ic": "🗓️",
+     "lv": "B1"
+    },
+    {
+     "ko": "며칠",
+     "fr": "Quelques jours / combien de jours (jamais 몇일)",
+     "c": "23",
+     "ic": "📆",
+     "lv": "A2"
+    },
+    {
+     "ko": "네 시예요",
+     "fr": "Il est 4 heures",
+     "c": "23",
+     "ic": "🕓",
+     "lv": "A1"
     }
    ]
   },
@@ -3696,6 +3981,27 @@
      "c": "22",
      "ic": "📺",
      "lv": "A1"
+    },
+    {
+     "ko": "문자 보냈어요 / 네, 문자 봤어요",
+     "fr": "J'ai envoyé un message / oui, j'ai vu le message",
+     "c": "23",
+     "ic": "💬",
+     "lv": "A2"
+    },
+    {
+     "ko": "청소하다 / 빨래",
+     "fr": "Faire le ménage / la lessive",
+     "c": "23",
+     "ic": "🧺",
+     "lv": "A2"
+    },
+    {
+     "ko": "빨간색",
+     "fr": "Rouge",
+     "c": "23",
+     "ic": "🔴",
+     "lv": "A1"
     }
    ]
   },
@@ -3959,7 +4265,7 @@
     {
      "ko": "다행히",
      "fr": "Heureusement",
-     "c": "14·15",
+     "c": "14·15·23",
      "ic": "😌",
      "lv": "A2"
     },
@@ -3980,7 +4286,7 @@
     {
      "ko": "대부분",
      "fr": "La plupart",
-     "c": "17",
+     "c": "17·23",
      "ic": "🍕",
      "lv": "A2"
     },
@@ -4022,7 +4328,7 @@
     {
      "ko": "훨씬",
      "fr": "Beaucoup plus (accentue une différence)",
-     "c": "9",
+     "c": "9·23",
      "ic": "📈",
      "lv": "A2"
     },
@@ -4036,7 +4342,7 @@
     {
      "ko": "조금 / 약간",
      "fr": "Un peu",
-     "c": "13",
+     "c": "13·23",
      "ic": "🤏",
      "lv": "A2"
     },
@@ -4148,7 +4454,7 @@
     {
      "ko": "유용하다",
      "fr": "Utile",
-     "c": "2",
+     "c": "2·23",
      "ic": "🧰",
      "lv": "A2"
     },
@@ -4162,7 +4468,7 @@
     {
      "ko": "필요하다",
      "fr": "Nécessaire",
-     "c": "2",
+     "c": "2·23",
      "ic": "🔑",
      "lv": "A2"
     },
@@ -4312,6 +4618,41 @@
      "c": "22",
      "ic": "≈",
      "lv": "A2"
+    },
+    {
+     "ko": "좋아지다",
+     "fr": "Devenir meilleur, s'améliorer",
+     "c": "23",
+     "ic": "📈",
+     "lv": "A2"
+    },
+    {
+     "ko": "특히",
+     "fr": "Surtout, particulièrement",
+     "c": "23",
+     "ic": "⭐",
+     "lv": "A2"
+    },
+    {
+     "ko": "통",
+     "fr": "Compteur pour les e-mails et lettres",
+     "c": "23",
+     "ic": "✉️",
+     "lv": "B1"
+    },
+    {
+     "ko": "효율적이다 / 효과적이다",
+     "fr": "Efficace (rendement) / efficace (résultat)",
+     "c": "23",
+     "ic": "⚙️",
+     "lv": "B2"
+    },
+    {
+     "ko": "일반적인",
+     "fr": "Général, habituel",
+     "c": "23",
+     "ic": "🌐",
+     "lv": "B1"
     }
    ]
   }
@@ -4655,7 +4996,7 @@
      "sens": "Je pense que (futur)",
      "ex": "데모가 있을 거라고 생각해요",
      "tr": "Je pense qu'il y aura des manifs",
-     "c": "17·22",
+     "c": "17·22·23",
      "ic": "💭",
      "lv": "B1"
     },
@@ -4720,6 +5061,15 @@
      "tr": "Ça ne va pas être facile",
      "c": "21",
      "ic": "🔮",
+     "lv": "A2"
+    },
+    {
+     "form": "-(으)ㄹ 것 같아요",
+     "sens": "J'ai l'impression que…, on dirait que…",
+     "ex": "머리가 터질 것 같아요",
+     "tr": "J'ai l'impression que ma tête va exploser",
+     "c": "23",
+     "ic": "💭",
      "lv": "A2"
     }
    ]
@@ -4843,6 +5193,33 @@
      "c": "22",
      "ic": "⚠️",
      "lv": "A2"
+    },
+    {
+     "form": "-기 위해(서)",
+     "sens": "Pour, afin de (+ verbe)",
+     "ex": "이 웹사이트를 만들기 위해 많이 일했어요",
+     "tr": "J'ai beaucoup travaillé pour créer ce site",
+     "c": "23",
+     "ic": "🎯",
+     "lv": "B1"
+    },
+    {
+     "form": "-기에는",
+     "sens": "Pour (quelqu'un / faire) : trop… pour",
+     "ex": "다른 기술 감독이 쓰기에는 정보가 너무 많아요",
+     "tr": "Trop d'informations pour qu'un autre directeur technique s'en serve",
+     "c": "23",
+     "ic": "⚖️",
+     "lv": "B2"
+    },
+    {
+     "form": "-(이)면",
+     "sens": "Si (condition)",
+     "ex": "좋은 음악이면 춤춰요",
+     "tr": "Si c'est de la bonne musique, je danse",
+     "c": "23",
+     "ic": "🔀",
+     "lv": "A2"
     }
    ]
   },
@@ -4872,7 +5249,7 @@
      "sens": "Devenir (changement)",
      "ex": "쉬워져요",
      "tr": "Ça devient facile",
-     "c": "12·21",
+     "c": "12·21·23",
      "ic": "🦋",
      "lv": "B1"
     },
@@ -5308,6 +5685,13 @@
    "fr": "Le ㄱ de 과 se prononce tendu [ㄲ]",
    "c": "20",
    "ic": "🦷",
+   "lv": "A2"
+  },
+  {
+   "ko": "며칠",
+   "fr": "On écrit 며칠, jamais 몇일 (prononcé [며칠])",
+   "c": "23",
+   "ic": "✍️",
    "lv": "A2"
   }
  ]
