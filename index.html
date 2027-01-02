@@ -618,9 +618,12 @@ function writeView(b,i){
  <form id="wf"><input class="type ko" id="wi" lang="ko" autocomplete="off" autocapitalize="off" placeholder="한국어로…"><div style="display:flex;gap:10px;justify-content:center;margin-top:12px;flex-wrap:wrap"><button class="btn" type="button" id="whint">Indice</button><button class="btn pri" type="submit">Vérifier</button></div></form><div class="fb" id="fb"></div></div></div>`;
  let hint=0;$('#wi').focus();
  $('#whint').onclick=()=>{hint++;const t=i.ko.split(' / ')[0];$('#fb').innerHTML=`<span class="ko">${esc(t.slice(0,hint))}</span>${'＿'.repeat(Math.max(0,t.length-hint))}`};
- $('#wf').onsubmit=e=>{e.preventDefault();if(S.locked)return;const v=norm($('#wi').value),alts=i.ko.split(' / ').map(norm);const good=alts.includes(v);S.locked=1;speak(i.ko);
-  if(good)pop(pick(YAY));$('#fb').innerHTML=good?(hint?'✅ Juste, avec indice':'✅ <b>Parfait !</b>'):`❌ La réponse : <b class="ko">${esc(i.ko)}</b>`;
-  setTimeout(()=>{S.locked=0;after(good?(hint?1:2):0)},good?1000:2600)};
+ let wq=null;const wnext=()=>{if(wq===null)return;const q=wq;wq=null;S.locked=0;after(q)};
+ $('#wf').onsubmit=e=>{e.preventDefault();if(wq!==null){wnext();return}if(S.locked)return;const raw=$('#wi').value.trim(),v=norm(raw),alts=i.ko.split(' / ').map(norm);const good=alts.includes(v);S.locked=1;speak(i.ko);
+  if(good)pop(pick(YAY));wq=good?(hint?1:2):0;$('#wi').readOnly=true;$('#wi').blur();
+  $('#fb').innerHTML=(good?(hint?'✅ Juste, avec indice':'✅ <b>Parfait !</b>')+` <b class="ko">${esc(i.ko)}</b>`:`❌ Ta réponse : <span class="ko">${esc(raw||'—')}</span><br>La bonne réponse : <b class="ko">${esc(i.ko)}</b>`)+`<div style="margin-top:12px"><button class="btn pri" type="button" id="wnext">Suivant →</button></div><div class="sub" style="margin-top:6px">ou touche la carte pour continuer</div>`;
+  $('#whint').style.display='none';$('#wf').querySelector('[type=submit]').style.display='none';$('#wnext').onclick=ev=>{ev.stopPropagation();wnext()}};
+ b.querySelector('.qcard').addEventListener('click',ev=>{if(wq===null)return;if(ev.target.closest('[data-say]'))return;wnext()});
 }
 
 /* ---------- carnet ---------- */
